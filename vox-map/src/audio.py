@@ -280,8 +280,12 @@ def mix(scene, narration_wav, offset, out_path):
     vpeak = np.max(np.abs(voice))
     moves = scene.camera.moves()
     fr = lambda f: f / geo.FPS
-    cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 4.3,
-            "b6": fr(moves[2][0]), "b7": fr(moves[2][1]) + 1.7, "b8": fr(moves[3][0])}
+    if len(moves) >= 6:      # six-move stories: home, other side, event, aftermath, voyage, close-up, payoff
+        cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 15.0,
+                "b6": fr(moves[2][0]), "b7": fr(moves[3][0]), "b8": fr(moves[5][0])}
+    else:
+        cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 4.3,
+                "b6": fr(moves[2][0]), "b7": fr(moves[2][1]) + 1.7, "b8": fr(moves[3][0])}
     mus = score(length, cuts)
     mus = norm(mus, 1.0)
     duck = 1 - 0.45 * voice_envelope(voice)
@@ -306,4 +310,5 @@ if __name__ == "__main__":
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     sc = mod.build()
-    mix(sc, os.path.join(mod.ROOT, "build/master/narration.wav"), mod.OFFSET, sys.argv[2])
+    master = getattr(mod, "MASTER", os.path.join(mod.ROOT, "build/master"))
+    mix(sc, os.path.join(master, "narration.wav"), mod.OFFSET, sys.argv[2])

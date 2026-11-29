@@ -1,0 +1,1334 @@
+{
+  "wer_vs_script": 0.04216867469879518,
+  "heard": "In October 1904, Russia sent its Baltic fleet to fight a war on the far side of the world. Its enemy was Japan. Japan had struck Russia's Pacific Squadron at Port Arthur and trapped it there, so the Tsar sent his Baltic ships to the rescue. Six days out on a dark night in the North Sea, Russian lookouts spotted Japanese torpedo boats, 9 ,000 kilometers from Japan. They were trawlers from Hull. The fleet opened fire. A trawler sank, two fishermen died, and Russian shells even hit a Russian cruiser. Britain was furious, and the two empires edged toward war. Russia accepted an international inquiry and paid 65 ,000 pounds. The fleet steamed on around Africa, and at Madagascar, learned that Port Arthur had already fallen. Seven months and 18 ,000 nautical miles from home, it met Japan's navy at Tsushima. Within two days, it was gone. Only three ships reached Vladivostok. In Hull, a stone fisherman still marks the night Russia's navy attacked Britain.",
+  "words": [
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s1",
+      "start": 0.0,
+      "end": 0.14,
+      "heard": "In"
+    },
+    {
+      "word": "October",
+      "key": "october",
+      "sentence": "s1",
+      "start": 0.14,
+      "end": 0.52,
+      "heard": "October"
+    },
+    {
+      "word": "1904,",
+      "key": "1904",
+      "sentence": "s1",
+      "start": 0.52,
+      "end": 1.28,
+      "heard": "1904,"
+    },
+    {
+      "word": "Russia",
+      "key": "russia",
+      "sentence": "s1",
+      "start": 1.7,
+      "end": 2.1,
+      "heard": "Russia"
+    },
+    {
+      "word": "sent",
+      "key": "sent",
+      "sentence": "s1",
+      "start": 2.1,
+      "end": 2.38,
+      "heard": "sent"
+    },
+    {
+      "word": "its",
+      "key": "its",
+      "sentence": "s1",
+      "start": 2.38,
+      "end": 2.58,
+      "heard": "its"
+    },
+    {
+      "word": "Baltic",
+      "key": "baltic",
+      "sentence": "s1",
+      "start": 2.58,
+      "end": 2.94,
+      "heard": "Baltic"
+    },
+    {
+      "word": "Fleet",
+      "key": "fleet",
+      "sentence": "s1",
+      "start": 2.94,
+      "end": 3.22,
+      "heard": "fleet"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s1",
+      "start": 3.22,
+      "end": 3.64,
+      "heard": "to"
+    },
+    {
+      "word": "fight",
+      "key": "fight",
+      "sentence": "s1",
+      "start": 3.64,
+      "end": 3.8,
+      "heard": "fight"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s1",
+      "start": 3.8,
+      "end": 3.96,
+      "heard": "a"
+    },
+    {
+      "word": "war",
+      "key": "war",
+      "sentence": "s1",
+      "start": 3.96,
+      "end": 4.14,
+      "heard": "war"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s1",
+      "start": 4.14,
+      "end": 4.32,
+      "heard": "on"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s1",
+      "start": 4.32,
+      "end": 4.42,
+      "heard": "the"
+    },
+    {
+      "word": "far",
+      "key": "far",
+      "sentence": "s1",
+      "start": 4.42,
+      "end": 4.64,
+      "heard": "far"
+    },
+    {
+      "word": "side",
+      "key": "side",
+      "sentence": "s1",
+      "start": 4.64,
+      "end": 4.9,
+      "heard": "side"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s1",
+      "start": 4.9,
+      "end": 5.02,
+      "heard": "of"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s1",
+      "start": 5.02,
+      "end": 5.14,
+      "heard": "the"
+    },
+    {
+      "word": "world.",
+      "key": "world",
+      "sentence": "s1",
+      "start": 5.14,
+      "end": 5.44,
+      "heard": "world."
+    },
+    {
+      "word": "Its",
+      "key": "its",
+      "sentence": "s2",
+      "start": 5.94,
+      "end": 6.08,
+      "heard": "Its"
+    },
+    {
+      "word": "enemy",
+      "key": "enemy",
+      "sentence": "s2",
+      "start": 6.08,
+      "end": 6.42,
+      "heard": "enemy"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s2",
+      "start": 6.42,
+      "end": 6.7,
+      "heard": "was"
+    },
+    {
+      "word": "Japan.",
+      "key": "japan",
+      "sentence": "s2",
+      "start": 6.7,
+      "end": 7.16,
+      "heard": "Japan."
+    },
+    {
+      "word": "Japan",
+      "key": "japan",
+      "sentence": "s3",
+      "start": 7.68,
+      "end": 8.0,
+      "heard": "Japan"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s3",
+      "start": 8.0,
+      "end": 8.24,
+      "heard": "had"
+    },
+    {
+      "word": "struck",
+      "key": "struck",
+      "sentence": "s3",
+      "start": 8.24,
+      "end": 8.56,
+      "heard": "struck"
+    },
+    {
+      "word": "Russia's",
+      "key": "russias",
+      "sentence": "s3",
+      "start": 8.56,
+      "end": 9.16,
+      "heard": "Russia's"
+    },
+    {
+      "word": "Pacific",
+      "key": "pacific",
+      "sentence": "s3",
+      "start": 9.16,
+      "end": 9.44,
+      "heard": "Pacific"
+    },
+    {
+      "word": "squadron",
+      "key": "squadron",
+      "sentence": "s3",
+      "start": 9.44,
+      "end": 9.84,
+      "heard": "Squadron"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s3",
+      "start": 9.84,
+      "end": 10.1,
+      "heard": "at"
+    },
+    {
+      "word": "Port",
+      "key": "port",
+      "sentence": "s3",
+      "start": 10.1,
+      "end": 10.26,
+      "heard": "Port"
+    },
+    {
+      "word": "Arthur",
+      "key": "arthur",
+      "sentence": "s3",
+      "start": 10.26,
+      "end": 10.62,
+      "heard": "Arthur"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s3",
+      "start": 10.62,
+      "end": 10.96,
+      "heard": "and"
+    },
+    {
+      "word": "trapped",
+      "key": "trapped",
+      "sentence": "s3",
+      "start": 10.96,
+      "end": 11.26,
+      "heard": "trapped"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s3",
+      "start": 11.26,
+      "end": 11.4,
+      "heard": "it"
+    },
+    {
+      "word": "there,",
+      "key": "there",
+      "sentence": "s3",
+      "start": 11.4,
+      "end": 11.64,
+      "heard": "there,"
+    },
+    {
+      "word": "so",
+      "key": "so",
+      "sentence": "s3",
+      "start": 11.76,
+      "end": 12.14,
+      "heard": "so"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s3",
+      "start": 12.14,
+      "end": 12.34,
+      "heard": "the"
+    },
+    {
+      "word": "Tsar",
+      "key": "tsar",
+      "sentence": "s3",
+      "start": 12.34,
+      "end": 12.6,
+      "heard": "Tsar"
+    },
+    {
+      "word": "sent",
+      "key": "sent",
+      "sentence": "s3",
+      "start": 12.6,
+      "end": 12.96,
+      "heard": "sent"
+    },
+    {
+      "word": "his",
+      "key": "his",
+      "sentence": "s3",
+      "start": 12.96,
+      "end": 13.14,
+      "heard": "his"
+    },
+    {
+      "word": "Baltic",
+      "key": "baltic",
+      "sentence": "s3",
+      "start": 13.14,
+      "end": 13.52,
+      "heard": "Baltic"
+    },
+    {
+      "word": "ships",
+      "key": "ships",
+      "sentence": "s3",
+      "start": 13.52,
+      "end": 13.8,
+      "heard": "ships"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s3",
+      "start": 13.8,
+      "end": 14.0,
+      "heard": "to"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s3",
+      "start": 14.0,
+      "end": 14.14,
+      "heard": "the"
+    },
+    {
+      "word": "rescue.",
+      "key": "rescue",
+      "sentence": "s3",
+      "start": 14.14,
+      "end": 14.48,
+      "heard": "rescue."
+    },
+    {
+      "word": "Six",
+      "key": "six",
+      "sentence": "s4",
+      "start": 15.14,
+      "end": 15.3,
+      "heard": "Six"
+    },
+    {
+      "word": "days",
+      "key": "days",
+      "sentence": "s4",
+      "start": 15.3,
+      "end": 15.52,
+      "heard": "days"
+    },
+    {
+      "word": "out,",
+      "key": "out",
+      "sentence": "s4",
+      "start": 15.52,
+      "end": 15.84,
+      "heard": "out"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s4",
+      "start": 15.84,
+      "end": 15.98,
+      "heard": "on"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s4",
+      "start": 15.98,
+      "end": 16.12,
+      "heard": "a"
+    },
+    {
+      "word": "dark",
+      "key": "dark",
+      "sentence": "s4",
+      "start": 16.12,
+      "end": 16.32,
+      "heard": "dark"
+    },
+    {
+      "word": "night",
+      "key": "night",
+      "sentence": "s4",
+      "start": 16.32,
+      "end": 16.52,
+      "heard": "night"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s4",
+      "start": 16.52,
+      "end": 16.68,
+      "heard": "in"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s4",
+      "start": 16.68,
+      "end": 16.82,
+      "heard": "the"
+    },
+    {
+      "word": "North",
+      "key": "north",
+      "sentence": "s4",
+      "start": 16.82,
+      "end": 16.96,
+      "heard": "North"
+    },
+    {
+      "word": "Sea,",
+      "key": "sea",
+      "sentence": "s4",
+      "start": 16.96,
+      "end": 17.26,
+      "heard": "Sea,"
+    },
+    {
+      "word": "Russian",
+      "key": "russian",
+      "sentence": "s4",
+      "start": 17.74,
+      "end": 18.04,
+      "heard": "Russian"
+    },
+    {
+      "word": "lookouts",
+      "key": "lookouts",
+      "sentence": "s4",
+      "start": 18.04,
+      "end": 18.48,
+      "heard": "lookouts"
+    },
+    {
+      "word": "spotted",
+      "key": "spotted",
+      "sentence": "s4",
+      "start": 18.48,
+      "end": 18.82,
+      "heard": "spotted"
+    },
+    {
+      "word": "Japanese",
+      "key": "japanese",
+      "sentence": "s4",
+      "start": 18.82,
+      "end": 19.48,
+      "heard": "Japanese"
+    },
+    {
+      "word": "torpedo",
+      "key": "torpedo",
+      "sentence": "s4",
+      "start": 19.48,
+      "end": 19.92,
+      "heard": "torpedo"
+    },
+    {
+      "word": "boats,",
+      "key": "boats",
+      "sentence": "s4",
+      "start": 19.92,
+      "end": 20.32,
+      "heard": "boats,"
+    },
+    {
+      "word": "nine",
+      "key": "nine",
+      "sentence": "s4",
+      "start": 20.9,
+      "end": 21.04,
+      "heard": "9"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s4",
+      "start": 21.04,
+      "end": 21.54,
+      "heard": ",000"
+    },
+    {
+      "word": "kilometres",
+      "key": "kilometres",
+      "sentence": "s4",
+      "start": 21.54,
+      "end": 21.82,
+      "heard": "kilometers"
+    },
+    {
+      "word": "from",
+      "key": "from",
+      "sentence": "s4",
+      "start": 21.82,
+      "end": 22.22,
+      "heard": "from"
+    },
+    {
+      "word": "Japan.",
+      "key": "japan",
+      "sentence": "s4",
+      "start": 22.22,
+      "end": 22.7,
+      "heard": "Japan."
+    },
+    {
+      "word": "They",
+      "key": "they",
+      "sentence": "s5",
+      "start": 23.14,
+      "end": 23.3,
+      "heard": "They"
+    },
+    {
+      "word": "were",
+      "key": "were",
+      "sentence": "s5",
+      "start": 23.3,
+      "end": 23.44,
+      "heard": "were"
+    },
+    {
+      "word": "trawlers",
+      "key": "trawlers",
+      "sentence": "s5",
+      "start": 23.44,
+      "end": 23.78,
+      "heard": "trawlers"
+    },
+    {
+      "word": "from",
+      "key": "from",
+      "sentence": "s5",
+      "start": 23.78,
+      "end": 24.04,
+      "heard": "from"
+    },
+    {
+      "word": "Hull.",
+      "key": "hull",
+      "sentence": "s5",
+      "start": 24.04,
+      "end": 24.32,
+      "heard": "Hull."
+    },
+    {
+      "word": "The",
+      "key": "the",
+      "sentence": "s6",
+      "start": 24.76,
+      "end": 24.94,
+      "heard": "The"
+    },
+    {
+      "word": "fleet",
+      "key": "fleet",
+      "sentence": "s6",
+      "start": 24.94,
+      "end": 25.14,
+      "heard": "fleet"
+    },
+    {
+      "word": "opened",
+      "key": "opened",
+      "sentence": "s6",
+      "start": 25.14,
+      "end": 25.5,
+      "heard": "opened"
+    },
+    {
+      "word": "fire.",
+      "key": "fire",
+      "sentence": "s6",
+      "start": 25.5,
+      "end": 25.88,
+      "heard": "fire."
+    },
+    {
+      "word": "A",
+      "key": "a",
+      "sentence": "s6",
+      "start": 26.36,
+      "end": 26.52,
+      "heard": "A"
+    },
+    {
+      "word": "trawler",
+      "key": "trawler",
+      "sentence": "s6",
+      "start": 26.52,
+      "end": 26.8,
+      "heard": "trawler"
+    },
+    {
+      "word": "sank,",
+      "key": "sank",
+      "sentence": "s6",
+      "start": 26.8,
+      "end": 27.12,
+      "heard": "sank,"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s6",
+      "start": 27.46,
+      "end": 27.62,
+      "heard": "two"
+    },
+    {
+      "word": "fishermen",
+      "key": "fishermen",
+      "sentence": "s6",
+      "start": 27.62,
+      "end": 27.92,
+      "heard": "fishermen"
+    },
+    {
+      "word": "died,",
+      "key": "died",
+      "sentence": "s6",
+      "start": 27.92,
+      "end": 28.32,
+      "heard": "died,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s6",
+      "start": 28.32,
+      "end": 28.62,
+      "heard": "and"
+    },
+    {
+      "word": "Russian",
+      "key": "russian",
+      "sentence": "s6",
+      "start": 28.62,
+      "end": 28.98,
+      "heard": "Russian"
+    },
+    {
+      "word": "shells",
+      "key": "shells",
+      "sentence": "s6",
+      "start": 28.98,
+      "end": 29.32,
+      "heard": "shells"
+    },
+    {
+      "word": "even",
+      "key": "even",
+      "sentence": "s6",
+      "start": 29.32,
+      "end": 29.68,
+      "heard": "even"
+    },
+    {
+      "word": "hit",
+      "key": "hit",
+      "sentence": "s6",
+      "start": 29.68,
+      "end": 29.86,
+      "heard": "hit"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s6",
+      "start": 29.86,
+      "end": 30.02,
+      "heard": "a"
+    },
+    {
+      "word": "Russian",
+      "key": "russian",
+      "sentence": "s6",
+      "start": 30.02,
+      "end": 30.32,
+      "heard": "Russian"
+    },
+    {
+      "word": "cruiser.",
+      "key": "cruiser",
+      "sentence": "s6",
+      "start": 30.32,
+      "end": 30.66,
+      "heard": "cruiser."
+    },
+    {
+      "word": "Britain",
+      "key": "britain",
+      "sentence": "s7",
+      "start": 31.36,
+      "end": 31.54,
+      "heard": "Britain"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s7",
+      "start": 31.54,
+      "end": 31.78,
+      "heard": "was"
+    },
+    {
+      "word": "furious,",
+      "key": "furious",
+      "sentence": "s7",
+      "start": 31.78,
+      "end": 32.16,
+      "heard": "furious,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s7",
+      "start": 32.46,
+      "end": 32.66,
+      "heard": "and"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s7",
+      "start": 32.66,
+      "end": 32.78,
+      "heard": "the"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s7",
+      "start": 32.78,
+      "end": 32.98,
+      "heard": "two"
+    },
+    {
+      "word": "empires",
+      "key": "empires",
+      "sentence": "s7",
+      "start": 32.98,
+      "end": 33.3,
+      "heard": "empires"
+    },
+    {
+      "word": "edged",
+      "key": "edged",
+      "sentence": "s7",
+      "start": 33.3,
+      "end": 33.68,
+      "heard": "edged"
+    },
+    {
+      "word": "toward",
+      "key": "toward",
+      "sentence": "s7",
+      "start": 33.68,
+      "end": 34.02,
+      "heard": "toward"
+    },
+    {
+      "word": "war.",
+      "key": "war",
+      "sentence": "s7",
+      "start": 34.02,
+      "end": 34.3,
+      "heard": "war."
+    },
+    {
+      "word": "Russia",
+      "key": "russia",
+      "sentence": "s8",
+      "start": 34.8,
+      "end": 35.1,
+      "heard": "Russia"
+    },
+    {
+      "word": "accepted",
+      "key": "accepted",
+      "sentence": "s8",
+      "start": 35.1,
+      "end": 35.58,
+      "heard": "accepted"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s8",
+      "start": 35.58,
+      "end": 35.8,
+      "heard": "an"
+    },
+    {
+      "word": "international",
+      "key": "international",
+      "sentence": "s8",
+      "start": 35.8,
+      "end": 36.32,
+      "heard": "international"
+    },
+    {
+      "word": "inquiry,",
+      "key": "inquiry",
+      "sentence": "s8",
+      "start": 36.32,
+      "end": 36.78,
+      "heard": "inquiry"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s8",
+      "start": 36.78,
+      "end": 37.34,
+      "heard": "and"
+    },
+    {
+      "word": "paid",
+      "key": "paid",
+      "sentence": "s8",
+      "start": 37.34,
+      "end": 37.6,
+      "heard": "paid"
+    },
+    {
+      "word": "sixty-five",
+      "key": "sixtyfive",
+      "sentence": "s8",
+      "start": 37.6,
+      "end": 38.2,
+      "heard": "65"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s8",
+      "start": 38.2,
+      "end": 38.74,
+      "heard": ",000"
+    },
+    {
+      "word": "pounds.",
+      "key": "pounds",
+      "sentence": "s8",
+      "start": 38.74,
+      "end": 39.08,
+      "heard": "pounds."
+    },
+    {
+      "word": "The",
+      "key": "the",
+      "sentence": "s9",
+      "start": 39.66,
+      "end": 39.88,
+      "heard": "The"
+    },
+    {
+      "word": "fleet",
+      "key": "fleet",
+      "sentence": "s9",
+      "start": 39.88,
+      "end": 40.12,
+      "heard": "fleet"
+    },
+    {
+      "word": "steamed",
+      "key": "steamed",
+      "sentence": "s9",
+      "start": 40.12,
+      "end": 40.52,
+      "heard": "steamed"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s9",
+      "start": 40.52,
+      "end": 40.74,
+      "heard": "on"
+    },
+    {
+      "word": "around",
+      "key": "around",
+      "sentence": "s9",
+      "start": 40.74,
+      "end": 41.02,
+      "heard": "around"
+    },
+    {
+      "word": "Africa,",
+      "key": "africa",
+      "sentence": "s9",
+      "start": 41.02,
+      "end": 41.48,
+      "heard": "Africa,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s9",
+      "start": 41.48,
+      "end": 42.04,
+      "heard": "and"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s9",
+      "start": 42.04,
+      "end": 42.2,
+      "heard": "at"
+    },
+    {
+      "word": "Madagascar",
+      "key": "madagascar",
+      "sentence": "s9",
+      "start": 42.2,
+      "end": 42.74,
+      "heard": "Madagascar,"
+    },
+    {
+      "word": "learned",
+      "key": "learned",
+      "sentence": "s9",
+      "start": 43.12,
+      "end": 43.42,
+      "heard": "learned"
+    },
+    {
+      "word": "that",
+      "key": "that",
+      "sentence": "s9",
+      "start": 43.42,
+      "end": 43.62,
+      "heard": "that"
+    },
+    {
+      "word": "Port",
+      "key": "port",
+      "sentence": "s9",
+      "start": 43.62,
+      "end": 43.84,
+      "heard": "Port"
+    },
+    {
+      "word": "Arthur",
+      "key": "arthur",
+      "sentence": "s9",
+      "start": 43.84,
+      "end": 44.1,
+      "heard": "Arthur"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s9",
+      "start": 44.1,
+      "end": 44.32,
+      "heard": "had"
+    },
+    {
+      "word": "already",
+      "key": "already",
+      "sentence": "s9",
+      "start": 44.32,
+      "end": 44.66,
+      "heard": "already"
+    },
+    {
+      "word": "fallen.",
+      "key": "fallen",
+      "sentence": "s9",
+      "start": 44.66,
+      "end": 45.04,
+      "heard": "fallen."
+    },
+    {
+      "word": "Seven",
+      "key": "seven",
+      "sentence": "s10",
+      "start": 45.66,
+      "end": 45.88,
+      "heard": "Seven"
+    },
+    {
+      "word": "months",
+      "key": "months",
+      "sentence": "s10",
+      "start": 45.88,
+      "end": 46.2,
+      "heard": "months"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s10",
+      "start": 46.2,
+      "end": 46.48,
+      "heard": "and"
+    },
+    {
+      "word": "eighteen",
+      "key": "eighteen",
+      "sentence": "s10",
+      "start": 46.48,
+      "end": 46.86,
+      "heard": "18"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s10",
+      "start": 46.86,
+      "end": 47.42,
+      "heard": ",000"
+    },
+    {
+      "word": "nautical",
+      "key": "nautical",
+      "sentence": "s10",
+      "start": 47.42,
+      "end": 47.72,
+      "heard": "nautical"
+    },
+    {
+      "word": "miles",
+      "key": "miles",
+      "sentence": "s10",
+      "start": 47.72,
+      "end": 48.06,
+      "heard": "miles"
+    },
+    {
+      "word": "from",
+      "key": "from",
+      "sentence": "s10",
+      "start": 48.06,
+      "end": 48.32,
+      "heard": "from"
+    },
+    {
+      "word": "home,",
+      "key": "home",
+      "sentence": "s10",
+      "start": 48.32,
+      "end": 48.68,
+      "heard": "home,"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s10",
+      "start": 48.94,
+      "end": 49.18,
+      "heard": "it"
+    },
+    {
+      "word": "met",
+      "key": "met",
+      "sentence": "s10",
+      "start": 49.18,
+      "end": 49.36,
+      "heard": "met"
+    },
+    {
+      "word": "Japan's",
+      "key": "japans",
+      "sentence": "s10",
+      "start": 49.36,
+      "end": 49.94,
+      "heard": "Japan's"
+    },
+    {
+      "word": "navy",
+      "key": "navy",
+      "sentence": "s10",
+      "start": 49.94,
+      "end": 50.14,
+      "heard": "navy"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s10",
+      "start": 50.14,
+      "end": 50.4,
+      "heard": "at"
+    },
+    {
+      "word": "Tsushima.",
+      "key": "tsushima",
+      "sentence": "s10",
+      "start": 50.4,
+      "end": 50.8,
+      "heard": "Tsushima."
+    },
+    {
+      "word": "Within",
+      "key": "within",
+      "sentence": "s11",
+      "start": 51.3,
+      "end": 51.52,
+      "heard": "Within"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s11",
+      "start": 51.52,
+      "end": 51.78,
+      "heard": "two"
+    },
+    {
+      "word": "days,",
+      "key": "days",
+      "sentence": "s11",
+      "start": 51.78,
+      "end": 52.06,
+      "heard": "days,"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s11",
+      "start": 52.08,
+      "end": 52.2,
+      "heard": "it"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s11",
+      "start": 52.2,
+      "end": 52.32,
+      "heard": "was"
+    },
+    {
+      "word": "gone.",
+      "key": "gone",
+      "sentence": "s11",
+      "start": 52.32,
+      "end": 52.64,
+      "heard": "gone."
+    },
+    {
+      "word": "Only",
+      "key": "only",
+      "sentence": "s11",
+      "start": 53.04,
+      "end": 53.28,
+      "heard": "Only"
+    },
+    {
+      "word": "three",
+      "key": "three",
+      "sentence": "s11",
+      "start": 53.28,
+      "end": 53.6,
+      "heard": "three"
+    },
+    {
+      "word": "ships",
+      "key": "ships",
+      "sentence": "s11",
+      "start": 53.6,
+      "end": 53.88,
+      "heard": "ships"
+    },
+    {
+      "word": "reached",
+      "key": "reached",
+      "sentence": "s11",
+      "start": 53.88,
+      "end": 54.2,
+      "heard": "reached"
+    },
+    {
+      "word": "Vladivostok.",
+      "key": "vladivostok",
+      "sentence": "s11",
+      "start": 54.2,
+      "end": 54.9,
+      "heard": "Vladivostok."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s12",
+      "start": 54.9,
+      "end": 55.74,
+      "heard": "In"
+    },
+    {
+      "word": "Hull,",
+      "key": "hull",
+      "sentence": "s12",
+      "start": 55.74,
+      "end": 56.08,
+      "heard": "Hull,"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s12",
+      "start": 56.36,
+      "end": 56.44,
+      "heard": "a"
+    },
+    {
+      "word": "stone",
+      "key": "stone",
+      "sentence": "s12",
+      "start": 56.44,
+      "end": 56.76,
+      "heard": "stone"
+    },
+    {
+      "word": "fisherman",
+      "key": "fisherman",
+      "sentence": "s12",
+      "start": 56.76,
+      "end": 57.14,
+      "heard": "fisherman"
+    },
+    {
+      "word": "still",
+      "key": "still",
+      "sentence": "s12",
+      "start": 57.14,
+      "end": 57.46,
+      "heard": "still"
+    },
+    {
+      "word": "marks",
+      "key": "marks",
+      "sentence": "s12",
+      "start": 57.46,
+      "end": 57.74,
+      "heard": "marks"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s12",
+      "start": 57.74,
+      "end": 57.92,
+      "heard": "the"
+    },
+    {
+      "word": "night",
+      "key": "night",
+      "sentence": "s12",
+      "start": 57.92,
+      "end": 58.06,
+      "heard": "night"
+    },
+    {
+      "word": "Russia's",
+      "key": "russias",
+      "sentence": "s12",
+      "start": 58.06,
+      "end": 58.56,
+      "heard": "Russia's"
+    },
+    {
+      "word": "navy",
+      "key": "navy",
+      "sentence": "s12",
+      "start": 58.56,
+      "end": 58.84,
+      "heard": "navy"
+    },
+    {
+      "word": "attacked",
+      "key": "attacked",
+      "sentence": "s12",
+      "start": 58.84,
+      "end": 59.42,
+      "heard": "attacked"
+    },
+    {
+      "word": "Britain.",
+      "key": "britain",
+      "sentence": "s12",
+      "start": 59.42,
+      "end": 59.7,
+      "heard": "Britain."
+    }
+  ]
+}

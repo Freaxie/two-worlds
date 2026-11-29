@@ -352,6 +352,34 @@ class NoteEl(Pinned):
         return [(self.start, "write", {"dur": int(math.ceil(n / self.rate))})]
 
 
+class BeamEl(Pinned):
+    """Searchlight beams: yellow multiply wedges from a source to target points."""
+    kind = "paint"
+
+    def __init__(self, lon, lat, dx, dy, targets, start, end, grow=6, half=26, z=9):
+        super().__init__(lon, lat, dx, dy, start, end, z)
+        self.targets, self.grow, self.half = targets, grow, half
+
+    def draw(self, frame, f, cam):
+        sx, sy = self.pos(cam)
+        p = geo.smoothstep((f - self.start + 2) / self.grow)
+        L = ink.Layer()
+        for lon, lat, tdx, tdy in self.targets:
+            tx, ty = cam.project(lon, lat)
+            tx, ty = float(tx) + tdx, float(ty) + tdy
+            ex, ey = sx + (tx - sx) * p, sy + (ty - sy) * p
+            d = np.array([ex - sx, ey - sy])
+            n = np.array([-d[1], d[0]]) / (np.linalg.norm(d) + 1e-9) * self.half * p
+            poly = np.array([[sx, sy], [ex + n[0], ey + n[1]], [ex - n[0], ey - n[1]]])
+            m = np.zeros(L.cov.shape, np.uint8)
+            cv2.fillPoly(m, [np.round(poly * 8).astype(np.int32)], 255, cv2.LINE_AA, 3)
+            np.maximum(L.cov, m.astype(np.float32) / 255.0, out=L.cov)
+        L.multiply(frame, YELLOW, 0.8)
+
+    def events(self):
+        return [(self.start, "paint", {"dur": self.grow})]
+
+
 # ------------------------------------------------------------------ scene
 class Scene:
     def __init__(self, camera, elements, paint, n_frames, map_store):
@@ -399,6 +427,8 @@ class PaintSweep:
     """Yellow paint revealed south-to-north over 16 frames, ragged leading edge."""
 
     def __init__(self, poly, start, frames=16):
+        if isinstance(poly[0][0], (tuple, list)):
+            poly = [pt for p in poly for pt in p]
         self.poly, self.start, self.frames = np.asarray(poly), start, frames
         rng = np.random.default_rng(3)
         x = np.arange(geo.SCREEN_W)
@@ -412,7 +442,7 @@ class PaintSweep:
         if p >= 1:
             return None
         ys = cam.project_pts(self.poly)[:, 1]
-        top, bot = ys.min() - 20, ys.max() + 20
+        top, bot = max(ys.min(), -40) - 20, min(ys.max(), geo.SCREEN_H + 40) + 20
         yt = bot - geo.smoothstep(p) * (bot - top)
         yy = np.arange(geo.SCREEN_H, dtype=np.float32)[:, None]
         return np.clip((yy - yt - self.rag[None, :]) / 14.0 + 0.5, 0, 1)

@@ -17,7 +17,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 import geo
-import geodata
+import geodata as _default_geodata
+
+geodata = _default_geodata
 
 FONT_DIR = os.path.join(os.path.dirname(__file__), "..", "assets", "fonts")
 SHIFT = 4
@@ -252,6 +254,9 @@ def place(A, mask, cx, cy, angle=0.0, halo=7):
 
 # --------------------------------------------------------------------- build
 def build(scene, out_dir):
+    global geodata
+    if getattr(scene, "GEODATA", None):
+        geodata = importlib.import_module(scene.GEODATA)
     t0 = time.time()
     H, W = geo.H, geo.W
     print(f"map {W}x{H}")
@@ -275,8 +280,9 @@ def build(scene, out_dir):
     print(f"  land/lakes {time.time() - t0:.1f}s")
 
     featured = np.zeros((H, W), np.uint8)
-    fpoly = chaikin_closed(scene.FEATURED)
-    fill(featured, [fpoly], 1)
+    fpolys = scene.FEATURED if isinstance(scene.FEATURED[0][0], (tuple, list)) else [scene.FEATURED]
+    fpolys = [chaikin_closed(p, getattr(scene, "FEATURED_CHAIKIN", 3)) for p in fpolys]
+    fill(featured, fpolys, 1)
 
     water = (1 - land).astype(np.uint8)
     water_d = cv2.distanceTransform(water, cv2.DIST_L2, 5)
@@ -296,7 +302,7 @@ def build(scene, out_dir):
         for x in np.arange(4, W, 15.0):
             cv2.circle(strokes, (int(x * SC), int(y * SC)), int(1.9 * SC), 200, -1, cv2.LINE_AA, SHIFT)
     # rivers (major 3.5 px, minor 2.4 px), clipped to land
-    rivers = dict(geodata.RIVERS)
+    rivers = {k: list(v) for k, v in geodata.RIVERS.items()}
     for k, v in scene.EXTRA_RIVERS.items():
         rivers.setdefault(k, []).append(v)
     riv = np.zeros((H, W), np.uint8)
@@ -312,7 +318,8 @@ def build(scene, out_dir):
     del riv
     # featured region dashed border (4 px, 22 on / 18 off), inland only
     bord = np.zeros((H, W), np.uint8)
-    dashed(bord, geo.pts_px(np.vstack([fpoly, fpoly[:1]])), 4)
+    for fpoly in fpolys:
+        dashed(bord, geo.pts_px(np.vstack([fpoly, fpoly[:1]])), 4)
     land_in = cv2.erode(land, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)))
     bord = (bord.astype(np.float32) * land_in).astype(np.uint8)
     np.maximum(strokes, bord, out=strokes)
@@ -324,12 +331,15 @@ def build(scene, out_dir):
     del strokes
     print(f"  strokes {time.time() - t0:.1f}s")
 
-    compass(A, *scene.COMPASS)
+    compass(A, *scene.COMPASS, R=getattr(scene, "COMPASS_R", 150))
     for text, lon, lat, size, style, sp, ang in scene.LABELS:
         m = text_mask(text, size, style, sp)
         cx, cy = (float(v) for v in geo.to_px(lon, lat))
         place(A, m, cx, cy, ang)
     for name, lon, lat, dx, dy, size in scene.CITIES:
+        if dx < 0:
+            m = text_mask(name, size, "regular", 0.06)
+            dx = dx - m.shape[1]
         cx, cy = (float(v) for v in geo.to_px(lon, lat))
         dot = np.zeros((40, 40), np.uint8)
         cv2.circle(dot, (20 * SC, 20 * SC), 9 * SC, 255, -1, cv2.LINE_AA, SHIFT)
@@ -341,15 +351,15 @@ def build(scene, out_dir):
     # paper grain: faint ink speckle
     rng = np.random.default_rng(7)
     g = rng.random((H // 4 + 1, W // 4 + 1), dtype=np.float32)
-    g = cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)
+    g = cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[:H, :W]
     np.maximum(A, (np.clip(g - 0.55, 0, 1) * 22).astype(np.uint8), out=A)
 
     # yellow paint mask: featured region on land, ragged brush edge + texture
     paint = (featured & land).astype(np.float32)
     paint = cv2.GaussianBlur(paint, (0, 0), 3.0)
-    n1 = cv2.resize(rng.random((H // 32 + 1, W // 32 + 1), dtype=np.float32), (W, H))
+    n1 = cv2.resize(rng.random((H // 32 + 1, W // 32 + 1), dtype=np.float32), (W, H))[:H, :W]
     paint = np.clip((paint - 0.5 + (n1 - 0.5) * 0.35) * 6 + 0.5, 0, 1)
-    tex = cv2.resize(rng.random((H // 6 + 1, W // 6 + 1), dtype=np.float32), (W, H))
+    tex = cv2.resize(rng.random((H // 6 + 1, W // 6 + 1), dtype=np.float32), (W, H))[:H, :W]
     paint *= 0.9 + 0.1 * tex
     P = (paint * 255).astype(np.uint8)
     del paint, tex, n1, g
@@ -366,6 +376,7 @@ def build(scene, out_dir):
 
 
 def load_scene(path):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(path)))
     spec = importlib.util.spec_from_file_location("scene_map", path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)

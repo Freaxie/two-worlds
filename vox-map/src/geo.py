@@ -17,6 +17,17 @@ SCREEN_W, SCREEN_H = 1920, 1080
 FPS = 30
 
 
+def configure(lon0, lon1, lat0, lat1, s_px_per_deg):
+    """Set the map extent/scale for a story (call before anything else renders)."""
+    global LON0, LON1, LAT0, LAT1, MID_LAT, S, KX, W, H
+    LON0, LON1, LAT0, LAT1 = lon0, lon1, lat0, lat1
+    MID_LAT = 0.5 * (LAT0 + LAT1)
+    S = float(s_px_per_deg)
+    KX = S * math.cos(math.radians(MID_LAT))
+    W = int(math.ceil((LON1 - LON0) * KX))
+    H = int(math.ceil((LAT1 - LAT0) * S))
+
+
 def to_px(lon, lat):
     """lon/lat (scalars or arrays) -> mip-0 map pixels."""
     lon = np.asarray(lon, dtype=np.float64)

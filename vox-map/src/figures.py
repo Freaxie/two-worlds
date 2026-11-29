@@ -318,3 +318,110 @@ def dharma_wheel(size=120):
     S.add(S.ellipse(c, c, 0.11, 0.11), 0.2, 0.0)
     S.line([(c + 0.06 * math.cos(t), c + 0.06 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 30)], 0.02, 0.95)
     return S.finish()
+
+
+# ---------------------------------------------------------------- naval cast (Dogger Bank 1904)
+def ship(S, ox, oy, sc, tilt=0.0, funnels=2, tone=0.42, warship=True):
+    """Side-view steamship facing right; tilt in degrees (sinking)."""
+    import math as _m
+    ca, sa = _m.cos(_m.radians(tilt)), _m.sin(_m.radians(tilt))
+
+    def P(x, y):
+        X, Y = (x - 0.5) * sc, (y - 0.6) * sc * 0.5
+        return ox + 0.5 * sc + X * ca - Y * sa, oy + X * sa + Y * ca
+    S.add(S.poly([P(0.02, 0.6), P(0.98, 0.6), P(0.9, 0.8), P(0.1, 0.8)]), tone, 0.5)
+    S.line([P(0.04, 0.66), P(0.96, 0.66)], 0.008 * sc, 0.82)
+    if warship:
+        S.add(S.poly([P(0.25, 0.6), P(0.75, 0.6), P(0.72, 0.46), P(0.28, 0.46)]), tone + 0.18, 0.5)
+        for x in (0.14, 0.86):
+            S.add(S.ellipse(*P(x, 0.55), 0.06 * sc, 0.025 * sc), tone - 0.08, 0.4)
+            S.add(S.limb(*P(x, 0.54), *P(x + (0.12 if x < 0.5 else -0.12), 0.53), 0.012 * sc, 0.01 * sc), 0.15, 0.1)
+        for k in range(funnels):
+            x = 0.42 + k * 0.14
+            S.add(S.poly([P(x - 0.035, 0.46), P(x + 0.035, 0.46), P(x + 0.03, 0.22), P(x - 0.03, 0.22)]), tone - 0.05, 0.45)
+            S.line([P(x - 0.03, 0.27), P(x + 0.03, 0.27)], 0.012 * sc, 0.85)
+        for x in (0.3, 0.72):
+            S.add(S.curve([P(x, 0.46), P(x, 0.05)], 0.012 * sc), 0.2, 0.0)
+            S.add(S.ellipse(*P(x, 0.16), 0.025 * sc, 0.012 * sc), 0.25, 0.1)
+        for k in range(5):
+            S.add(S.ellipse(*P(0.3 + k * 0.1, 0.63), 0.008 * sc, 0.008 * sc), 0.9, 0.0)
+    else:
+        S.add(S.poly([P(0.55, 0.6), P(0.82, 0.6), P(0.82, 0.46), P(0.55, 0.46)]), tone + 0.25, 0.45)
+        S.add(S.poly([P(0.64, 0.46), P(0.72, 0.46), P(0.71, 0.18), P(0.65, 0.18)]), tone - 0.1, 0.45)
+        S.add(S.curve([P(0.3, 0.6), P(0.3, 0.02)], 0.012 * sc), 0.2, 0.0)
+        S.add(S.poly([P(0.31, 0.06), P(0.31, 0.5), P(0.48, 0.5)]), 0.9, 0.35)
+        S.add(S.curve([P(0.05, 0.6), P(0.18, 0.5)], 0.008 * sc), 0.2, 0.0)
+
+
+def battleship(w=280, h=280, sinking=False):
+    S = Sculpt(w, h)
+    if sinking:
+        ship(S, 0.04, 0.5, 0.9, tilt=-22, tone=0.38)
+        for k in range(7):
+            x = 0.12 + k * 0.12
+            S.add(S.ellipse(x, 0.62 + 0.02 * (k % 2), 0.07, 0.04), 0.93, 0.35)
+    else:
+        ship(S, 0.0, 0.55, 1.0, tone=0.42)
+    return S.finish()
+
+
+def trawler(w=170, h=170, sinking=False):
+    S = Sculpt(w, h)
+    if sinking:
+        ship(S, 0.05, 0.55, 0.9, tilt=30, tone=0.5, warship=False)
+        for k in range(5):
+            S.add(S.ellipse(0.12 + k * 0.19, 0.7, 0.09, 0.05), 0.93, 0.35)
+    else:
+        ship(S, 0.0, 0.62, 1.0, tone=0.5, warship=False)
+    return S.finish()
+
+
+def officer(w=160, h=190, beard=False, tone=0.22):
+    """Generic naval officer bust (peaked cap, double-breasted coat, epaulettes)."""
+    S = Sculpt(w, h)
+    S.add(S.poly([(0.04, 1.0), (0.96, 1.0), (0.9, 0.66), (0.66, 0.56), (0.34, 0.56), (0.1, 0.66)]), tone, 0.55)
+    for x in (0.14, 0.86):
+        S.add(S.ellipse(x, 0.66, 0.11, 0.045), 0.85, 0.35)
+    S.add(S.poly([(0.42, 0.56), (0.58, 0.56), (0.5, 0.72)]), 0.92, 0.2)
+    for y in (0.76, 0.86, 0.96):
+        for x in (0.4, 0.6):
+            S.add(S.ellipse(x, y, 0.018, 0.016), 0.92, 0.1)
+    S.add(S.limb(0.5, 0.5, 0.5, 0.58, 0.12, 0.13), 0.74, 0.4)
+    S.add(S.ellipse(0.5, 0.37, 0.13, 0.15), 0.76, 0.5)
+    if beard:
+        S.add(S.poly([(0.38, 0.4), (0.62, 0.4), (0.6, 0.52), (0.5, 0.57), (0.4, 0.52)]), 0.35, 0.4)
+    S.add(S.ellipse(0.5, 0.215, 0.17, 0.06), tone + 0.05, 0.45)
+    S.add(S.poly([(0.33, 0.24), (0.67, 0.24), (0.74, 0.29), (0.5, 0.3), (0.26, 0.29)]), 0.12, 0.2)
+    S.add(S.ellipse(0.5, 0.2, 0.03, 0.025), 0.9, 0.1)
+    S.line([(0.44, 0.36), (0.47, 0.36)], 0.012, 0.25)
+    S.line([(0.53, 0.36), (0.56, 0.36)], 0.012, 0.25)
+    return S.finish()
+
+
+def statue(w=130, h=230):
+    """Generic stone fisherman (oilskins, sou'wester) on a plinth."""
+    S = Sculpt(w, h)
+    stone = 0.78
+    S.add(S.poly([(0.12, 1.0), (0.88, 1.0), (0.82, 0.8), (0.18, 0.8)]), 0.7, 0.5)
+    S.add(S.poly([(0.22, 0.8), (0.78, 0.8), (0.74, 0.74), (0.26, 0.74)]), 0.82, 0.4)
+    S.add(S.poly([(0.32, 0.74), (0.68, 0.74), (0.64, 0.28), (0.36, 0.28)]), stone, 0.6)
+    S.add(S.limb(0.36, 0.32, 0.3, 0.55, 0.1, 0.08), stone - 0.05, 0.5)
+    S.add(S.limb(0.64, 0.32, 0.72, 0.5, 0.1, 0.08), stone - 0.05, 0.5)
+    S.add(S.ellipse(0.5, 0.2, 0.1, 0.075), stone + 0.05, 0.55)
+    S.add(S.poly([(0.32, 0.18), (0.68, 0.18), (0.62, 0.08), (0.38, 0.08)]), stone - 0.1, 0.5)
+    S.add(S.limb(0.28, 0.18, 0.72, 0.17, 0.035, 0.035), stone - 0.12, 0.3)
+    return S.finish()
+
+
+def document(lines, w=200, h=140, seal=True, big=None):
+    """Engraved paper document: cream paper, ink rules, no halftone."""
+    S = Sculpt(w, h)
+    S.add(S.poly([(0.02, 0.02), (0.98, 0.02), (0.98, 0.98), (0.02, 0.98)]), 0.97, 0.0)
+    S.line([(0.06, 0.07), (0.94, 0.07), (0.94, 0.93), (0.06, 0.93), (0.06, 0.07)], 0.012, 0.15)
+    S.line([(0.08, 0.1), (0.92, 0.1), (0.92, 0.9), (0.08, 0.9), (0.08, 0.1)], 0.005, 0.3)
+    for k in range(lines):
+        y = 0.24 + k * 0.6 / max(1, lines)
+        S.line([(0.14, y), (0.86 - 0.12 * (k % 2), y)], 0.012, 0.35)
+    if seal:
+        S.add(S.ellipse(0.78, 0.76, 0.08, 0.1), 0.25, 0.3)
+    return S.finish()

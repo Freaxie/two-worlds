@@ -1,0 +1,24 @@
+{
+  "title": "The Fleet That Attacked Britain by Mistake",
+  "slug": "dogger_1904",
+  "voice": "af_heart",
+  "speed": 1.08,
+  "lexicon": {
+    "Tsushima": "tsuʃˈimə",
+    "Vladivostok": "vlˌædɪvˈɑstɑk"
+  },
+  "sentences": [
+    {"id": "s1", "beat": 1, "pause_after": 0.40, "text": "In October 1904, Russia sent its Baltic Fleet to fight a war on the far side of the world."},
+    {"id": "s2", "beat": 2, "pause_after": 0.34, "text": "Its enemy was Japan."},
+    {"id": "s3", "beat": 3, "pause_after": 0.46, "text": "Japan had struck Russia's Pacific squadron at Port Arthur and trapped it there, so the Tsar sent his Baltic ships to the rescue."},
+    {"id": "s4", "beat": 4, "pause_after": 0.40, "text": "Six days out, on a dark night in the North Sea, Russian lookouts spotted Japanese torpedo boats, nine thousand kilometres from Japan."},
+    {"id": "s5", "beat": 4, "pause_after": 0.36, "text": "They were trawlers from Hull."},
+    {"id": "s6", "beat": 4, "pause_after": 0.46, "text": "The fleet opened fire. A trawler sank, two fishermen died, and Russian shells even hit a Russian cruiser."},
+    {"id": "s7", "beat": 5, "pause_after": 0.40, "text": "Britain was furious, and the two empires edged toward war."},
+    {"id": "s8", "beat": 6, "pause_after": 0.50, "text": "Russia accepted an international inquiry, and paid sixty-five thousand pounds."},
+    {"id": "s9", "beat": 7, "pause_after": 0.38, "text": "The fleet steamed on around Africa, and at Madagascar learned that Port Arthur had already fallen."},
+    {"id": "s10", "beat": 7, "pause_after": 0.36, "text": "Seven months and eighteen thousand nautical miles from home, it met Japan's navy at Tsushima."},
+    {"id": "s11", "beat": 7, "pause_after": 0.55, "text": "Within two days, it was gone. Only three ships reached Vladivostok."},
+    {"id": "s12", "beat": 8, "pause_after": 0.0, "text": "In Hull, a stone fisherman still marks the night Russia's navy attacked Britain."}
+  ]
+}
