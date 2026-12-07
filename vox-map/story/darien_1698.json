@@ -1,0 +1,27 @@
+{
+  "title": "The Colony That Cost Scotland Its Independence",
+  "slug": "darien_1698",
+  "voice": "af_heart",
+  "speed": 1.06,
+  "lexicon": {
+    "Darien": "dˈɛɹiˌɛn",
+    "Caledonia": "kˌælɪdˈOniə",
+    "Leith": "lˈiθ"
+  },
+  "sentences": [
+    {"id": "s1", "beat": 1, "pause_after": 0.42, "text": "In 1698, a small, poor kingdom tried to build an empire: Scotland."},
+    {"id": "s2", "beat": 2, "pause_after": 0.40, "text": "Next door, England already had colonies, and an East India Company that wanted no Scottish rivals."},
+    {"id": "s3", "beat": 3, "pause_after": 0.34, "text": "In 1695, Scotland chartered a trading company of its own."},
+    {"id": "s4", "beat": 3, "pause_after": 0.36, "text": "English pressure scared off investors in London and Hamburg."},
+    {"id": "s5", "beat": 3, "pause_after": 0.44, "text": "So Scots raised the money themselves: four hundred thousand pounds, an estimated quarter of the nation's liquid wealth."},
+    {"id": "s6", "beat": 4, "pause_after": 0.36, "text": "In July 1698, five ships left Leith with about twelve hundred settlers, bound for Darien, on the Isthmus of Panama."},
+    {"id": "s7", "beat": 4, "pause_after": 0.44, "text": "They called it New Caledonia, and built Fort Saint Andrew and New Edinburgh."},
+    {"id": "s8", "beat": 5, "pause_after": 0.36, "text": "Then came fever and hunger. And England's colonies were ordered not to help."},
+    {"id": "s9", "beat": 5, "pause_after": 0.46, "text": "Within eight months, the colony was abandoned. Only about three hundred settlers survived."},
+    {"id": "s10", "beat": 6, "pause_after": 0.40, "text": "A second fleet, unaware, arrived to find ruins, and then a Spanish siege. In April 1700, they gave up and left."},
+    {"id": "s11", "beat": 7, "pause_after": 0.50, "text": "In all, more than two thousand people died, and the money was gone."},
+    {"id": "s12", "beat": 8, "pause_after": 0.38, "text": "Seven years later, Scotland's parliament voted for union with England."},
+    {"id": "s13", "beat": 8, "pause_after": 0.40, "text": "The treaty included a payment called the Equivalent, and part of it repaid the Darien investors."},
+    {"id": "s14", "beat": 8, "pause_after": 0.0, "text": "Scotland's empire ended in a jungle. Its losses were settled by a new country: Great Britain."}
+  ]
+}

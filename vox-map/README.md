@@ -92,3 +92,11 @@ Easing is smoothstep, zoom is interpolated logarithmically, and moves are steppe
 - **No 1771 political borders are drawn,** since they can't be drawn reliably. The dashed border marks the approximate Kalmyk pastures; modern Kalmykia is drawn in ink for the payoff.
 - **Rivers were added** (Volga, Ural, Don, Emba and others) because the story depends on the Volga.
 - **"White" scissor edges use beige #F1EDE4,** to stay inside the four-colour palette.
+
+## Further productions
+
+| Story | Length | Files | Notes |
+|---|---|---|---|
+| The Fleet That Attacked Britain by Mistake (Dogger Bank, 1904) | 61.5 s | `deliverables/dogger_1904/` | World-scale map, naval cut-outs, searchlight beams |
+| The Island Sale That Settled Greenland (Danish West Indies, 1917) | 65.5 s | `deliverables/dwi_1917/` | Newspaper clipping, stamp, ballot, taped documents, engraved inset map |
+| The Colony That Cost Scotland Its Independence (Darien, 1698–1707) | 78.1 s | `deliverables/darien_1698/` | Inset of Caledonia Bay, second paint sweep for Great Britain, "lament" score (pipe drone, string pad, piano, tin whistle) about 10 dB under the voice, mix limited to −16.5 LUFS |

@@ -270,6 +270,23 @@ def voice_envelope(v, win=0.12):
     return np.convolve(act, np.ones(k) / k, mode="same")
 
 
+def loudness_limit(x, target_lufs=-16.5, ceiling_db=-1.2):
+    """Bring the mix to the target loudness, catching the few peaks above the ceiling with
+    a smooth gain envelope (instant attack via running max, ~120 ms release)."""
+    import pyloudnorm as pyln
+    from scipy.ndimage import maximum_filter1d
+    g = 10 ** ((target_lufs - pyln.Meter(SR).integrated_loudness(x)) / 20)
+    y = x * g
+    ceil = 10 ** (ceiling_db / 20)
+    peak = maximum_filter1d(np.max(np.abs(y), axis=1), size=int(0.004 * SR))
+    gain = np.minimum(1.0, ceil / (peak + 1e-9))
+    a = math.exp(-1 / (0.12 * SR))
+    sm = gain.copy()
+    for i in range(1, len(sm)):                 # release smoothing (attack is instant)
+        sm[i] = min(gain[i], a * sm[i - 1] + (1 - a) * gain[i])
+    return y * sm[:, None]
+
+
 def mix(scene, narration_wav, offset, out_path):
     length = int(scene.n_frames / geo.FPS * SR)
     v, sr = sf.read(narration_wav)
@@ -288,15 +305,18 @@ def mix(scene, narration_wav, offset, out_path):
     else:
         cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 4.3,
                 "b6": fr(moves[2][0]), "b7": fr(moves[2][1]) + 1.7, "b8": fr(moves[3][0])}
-    mus = score(length, cuts)
+    style = getattr(scene, "music_style", "drone")
+    mus = score_lament(length, cuts) if style == "lament" else score(length, cuts)
     mus = norm(mus, 1.0)
-    duck = 1 - 0.45 * voice_envelope(voice)
+    # "faint but present": lament bed sits ~10 dB under the voice and ducks only ~3 dB
+    duck = 1 - (0.3 if style == "lament" else 0.45) * voice_envelope(voice)
     vr = np.sqrt(np.mean(voice[voice != 0] ** 2))
-    mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** (-13 / 20)
+    mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** ((-10 if style == "lament" else -13) / 20)
     mus *= duck[:, None]
     sfx = render_sfx(scene.events(), length, vpeak)
     sfx *= 0.32 * vpeak / (np.max(np.abs(sfx)) + 1e-9)     # SFX bus peaks at 0.32x the voice peak
     master = np.stack([voice, voice], 1) + mus + sfx
+    master = loudness_limit(master)
     # peak to -0.3 dBFS (checked on a 4x oversampled copy)
     up = resample_poly(master, 4, 1, axis=0)
     peak = np.max(np.abs(up))
@@ -306,6 +326,136 @@ def mix(scene, narration_wav, offset, out_path):
     sf.write(out_path.replace(".wav", "_sfx.wav"), (sfx * 10 ** (-0.3 / 20) / peak).astype(np.float32), SR)
     print(f"mix: {length / SR:.2f}s, voice peak {vpeak:.3f}, true-peak-normalised to -0.3 dBFS -> {out_path}")
 
+
+# ------------------------------------------------------------------ score 2: Scottish lament
+def _adsr(n, a, r, sustain=1.0):
+    t = np.arange(n) / SR
+    e = np.minimum(1, t / max(a, 1e-3)) * sustain
+    rel = np.clip((t[-1] - t) / max(r, 1e-3), 0, 1)
+    return e * rel
+
+
+def piano_note(f, dur, vel=0.5):
+    """Soft piano-like tone: slightly inharmonic partials with per-partial decay + hammer."""
+    n = int((dur + 1.6) * SR)
+    t = np.arange(n) / SR
+    x = np.zeros(n)
+    B = 0.0004
+    for h in range(1, 9):
+        fh = f * h * math.sqrt(1 + B * h * h)
+        if fh > 9000:
+            break
+        x += np.sin(2 * math.pi * fh * t + RNG.uniform(0, 6.3)) * (0.9 ** h) / h * np.exp(-t * (0.9 + 0.55 * h))
+    x += lp(noise(n), 2500) * np.exp(-t / 0.006) * 0.05
+    x *= np.clip((dur + 1.4 - t) / 0.4, 0, 1)
+    return x * vel
+
+
+def whistle_note(f, dur, vel=0.5):
+    """Tin-whistle-like tone: sine + weak harmonics, delayed vibrato, breath noise."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    vib = 1 + 0.006 * np.sin(2 * math.pi * 5.2 * t) * np.clip((t - 0.25) / 0.3, 0, 1)
+    ph = 2 * math.pi * np.cumsum(f * vib) / SR
+    x = np.sin(ph) + 0.18 * np.sin(2 * ph) + 0.06 * np.sin(3 * ph)
+    x += bp(noise(n), f * 1.5, min(f * 4, 12000)) * 0.05
+    return x * _adsr(n, 0.06, 0.18) * vel
+
+
+def pipe_drone(f, n):
+    """Low bagpipe-style drone: buzzy harmonic stack through a gentle band-pass."""
+    t = np.arange(n) / SR
+    x = sum(np.sin(2 * math.pi * f * h * t * (1 + 0.0007 * h)) / h ** 1.1 for h in range(1, 14))
+    return bp(x, 70, 1600)
+
+
+def strings_pad(freqs, n):
+    t = np.arange(n) / SR
+    x = np.zeros(n)
+    for f in freqs:
+        for det in (-0.08, 0.0, 0.09):
+            ff = f * 2 ** (det / 12)
+            x += sum(np.sin(2 * math.pi * ff * h * t + RNG.uniform(0, 6)) / h for h in range(1, 7))
+    return lp(x / len(freqs), 1300)
+
+
+def score_lament(length, cuts):
+    """D-aeolian lament at 66 bpm: pipe drone, string pad, piano arpeggios, tin-whistle tune,
+    low drum during the voyage/siege; resolves to D major for the union."""
+    T = length / SR
+    out = np.zeros((length, 2))
+    beat = 60 / 66.0
+    bar = beat * 4
+    # chord per bar (MIDI roots/triads); tension section and major ending selected by time
+    prog = [[50, 53, 57], [48, 52, 55], [46, 50, 53], [48, 52, 55]]          # Dm C Bb C
+    tense = [[50, 53, 57], [50, 53, 57], [46, 50, 53], [45, 49, 52]]         # Dm Dm Bb A
+    bright = [[50, 54, 57], [43, 47, 50], [45, 49, 52], [50, 54, 57]]        # D G A D
+
+    def chord_at(tt, k):
+        if tt >= cuts["b8"]:
+            return bright[k % 4]
+        if cuts["b5"] <= tt < cuts["b7"]:
+            return tense[k % 4]
+        return prog[k % 4]
+
+    # drone (whole piece, swells in)
+    dr = pipe_drone(midi(38), length) * 0.22 + pipe_drone(midi(45), length) * 0.12
+    t = np.arange(length) / SR
+    dr *= np.clip(t / 4.0, 0, 1) * (0.8 + 0.2 * np.sin(2 * math.pi * t / 11))
+    out += np.stack([dr, dr * 0.95], 1)
+    # pad + piano per bar
+    k = 0
+    tt = 0.0
+    while tt < T:
+        notes = chord_at(tt, k)
+        i0, i1 = int(tt * SR), min(length, int((tt + bar + 0.6) * SR))
+        seg = strings_pad([midi(m) for m in notes], i1 - i0)
+        env = _adsr(i1 - i0, 0.8, 0.8)
+        out[i0:i1, 0] += seg * env * 0.32
+        out[i0:i1, 1] += np.roll(seg, 150) * env * 0.32
+        if tt >= cuts["b2"] - 0.1:              # piano arpeggio enters after the opening
+            arp = [notes[0] + 12, notes[1] + 12, notes[2] + 12, notes[1] + 24]
+            for j in range(8):
+                if tt >= cuts["b5"] and tt < cuts["b7"] and j % 2:
+                    continue                     # sparser during the hardship
+                m = arp[j % 4]
+                p = piano_note(midi(m), beat / 2, 0.22 if j % 4 else 0.3)
+                a = int((tt + j * beat / 2) * SR)
+                b = min(length, a + len(p))
+                if b > a:
+                    pan = 0.25 * math.sin(j)
+                    out[a:b, 0] += p[:b - a] * (1 - pan)
+                    out[a:b, 1] += p[:b - a] * (1 + pan)
+        tt += bar
+        k += 1
+    # tin-whistle tune: two phrases (voyage, ending)
+    tune = [(69, 1), (72, 0.5), (74, 0.5), (76, 1.5), (74, 0.5), (72, 1), (69, 1), (67, 1), (69, 3),
+            (0, 1), (76, 1), (79, 0.5), (81, 0.5), (79, 1), (76, 1), (74, 1.5), (72, 0.5), (74, 3)]
+    end_tune = [(74, 1), (78, 1), (81, 1.5), (78, 0.5), (76, 1), (74, 1), (73, 1), (74, 4)]
+    for start, melody in ((cuts["b4"] + bar * 0.5, tune), (cuts["b8"] + bar * 0.5, end_tune)):
+        tt = start
+        for m, d in melody:
+            if m and tt + d * beat < T - 0.3:
+                w = whistle_note(midi(m), d * beat * 0.98, 0.32)
+                a = int(tt * SR)
+                b = min(length, a + len(w))
+                out[a:b, 0] += w[:b - a] * 0.9
+                out[a:b, 1] += w[:b - a]
+            tt += d * beat
+    # low frame drum: voyage through siege
+    tt = cuts["b4"]
+    while tt < cuts["b7"]:
+        n = int(0.4 * SR)
+        hit = lp(noise(n), 140) * env_exp(n, 0.1) + np.sin(2 * math.pi * 55 * np.arange(n) / SR) * env_exp(n, 0.14)
+        a = int(tt * SR)
+        b = min(length, a + n)
+        g = 0.35 if tt < cuts["b5"] else 0.55
+        out[a:b] += (hit[:b - a] * g)[:, None]
+        tt += beat * 2
+    out = reverb(out, secs=2.8, mix=0.32)
+    fi = np.minimum(1, t / 1.5)
+    fo = np.minimum(1, (T - t) / 1.8)
+    return out * (fi * fo)[:, None]
 
 if __name__ == "__main__":
     spec = importlib.util.spec_from_file_location("scene", sys.argv[1])

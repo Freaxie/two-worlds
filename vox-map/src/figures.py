@@ -499,3 +499,85 @@ def ship_vignette(w=200, h=120):
     for k in range(5):
         S.line([(0.02 + k * 0.2, 0.92), (0.14 + k * 0.2, 0.92)], 0.02, 0.4)
     return S.finish()
+
+
+# ---------------------------------------------------------------- Darien cast (1690s)
+def thistle(w=150, h=200):
+    """Generic thistle (a common Scottish emblem) as a halftone cut-out."""
+    S = Sculpt(w, h)
+    S.add(S.curve([(0.5, 1.0), (0.5, 0.42)], 0.05), 0.35, 0.2)
+    for sx in (-1, 1):
+        S.add(S.poly([(0.5, 0.78), (0.5 + sx * 0.42, 0.62), (0.5 + sx * 0.3, 0.7), (0.5 + sx * 0.44, 0.8),
+                      (0.5 + sx * 0.22, 0.82)]), 0.4, 0.45)
+    S.add(S.ellipse(0.5, 0.36, 0.17, 0.14), 0.45, 0.55)
+    for k in range(7):
+        a = math.pi * (0.15 + 0.7 * k / 6)
+        S.add(S.limb(0.5, 0.36, 0.5 + 0.26 * math.cos(a), 0.36 + 0.2 * math.sin(a), 0.03, 0.02), 0.5, 0.2)
+    for k in range(9):
+        x = 0.3 + 0.4 * k / 8
+        S.add(S.limb(x, 0.25, 0.5 + (x - 0.5) * 1.5, 0.04 + abs(x - 0.5) * 0.3, 0.035, 0.015), 0.62, 0.3)
+    return S.finish()
+
+
+def merchant(w=160, h=200):
+    """Generic late-17th-century merchant: long wig, tricorn hat, cravat (no likeness)."""
+    S = Sculpt(w, h)
+    S.add(S.poly([(0.04, 1.0), (0.96, 1.0), (0.9, 0.68), (0.66, 0.58), (0.34, 0.58), (0.1, 0.68)]), 0.3, 0.55)
+    for y in (0.72, 0.8, 0.88, 0.96):
+        S.add(S.ellipse(0.5, y, 0.016, 0.014), 0.85, 0.1)
+    S.add(S.poly([(0.42, 0.56), (0.58, 0.56), (0.55, 0.72), (0.45, 0.72)]), 0.92, 0.3)
+    S.add(S.poly([(0.3, 0.3), (0.7, 0.3), (0.76, 0.66), (0.62, 0.6), (0.38, 0.6), (0.24, 0.66)]), 0.42, 0.55)
+    S.add(S.ellipse(0.5, 0.41, 0.13, 0.15), 0.86, 0.45)
+    S.add(S.poly([(0.2, 0.25), (0.8, 0.25), (0.66, 0.13), (0.5, 0.2), (0.34, 0.13)]), 0.18, 0.4)
+    S.line([(0.45, 0.38), (0.47, 0.38)], 0.012, 0.25)
+    S.line([(0.53, 0.38), (0.55, 0.38)], 0.012, 0.25)
+    return S.finish()
+
+
+def soldier(w=150, h=220):
+    """Generic 1690s Spanish-colonial soldier: morion-style helmet, breastplate, pike (no likeness)."""
+    S = Sculpt(w, h)
+    S.add(S.curve([(0.82, 0.0), (0.82, 1.0)], 0.03), 0.3, 0.0)
+    S.add(S.poly([(0.78, 0.0), (0.82, -0.04), (0.86, 0.0), (0.82, 0.08)]), 0.6, 0.3)
+    S.add(S.poly([(0.32, 0.6), (0.68, 0.6), (0.72, 1.0), (0.28, 1.0)]), 0.35, 0.5)
+    S.add(S.poly([(0.28, 0.32), (0.72, 0.32), (0.68, 0.62), (0.32, 0.62)]), 0.7, 0.65)
+    S.add(S.limb(0.7, 0.36, 0.82, 0.52, 0.09, 0.07), 0.4, 0.4)
+    S.add(S.limb(0.3, 0.36, 0.24, 0.6, 0.09, 0.07), 0.4, 0.4)
+    S.add(S.ellipse(0.5, 0.25, 0.1, 0.085), 0.75, 0.5)
+    S.add(S.poly([(0.26, 0.2), (0.74, 0.2), (0.66, 0.16), (0.6, 0.05), (0.5, 0.02), (0.4, 0.05), (0.34, 0.16)]), 0.62, 0.6)
+    S.line([(0.5, 0.02), (0.5, 0.17)], 0.02, 0.85)
+    return S.finish()
+
+
+def graves(w=220, h=140):
+    """Row of plain wooden grave markers."""
+    S = Sculpt(w, h)
+    S.add(S.poly([(0.0, 0.82), (1.0, 0.8), (1.0, 1.0), (0.0, 1.0)]), 0.55, 0.3)
+    for k, (x, hh) in enumerate([(0.15, 0.55), (0.38, 0.62), (0.62, 0.5), (0.85, 0.58)]):
+        S.add(S.limb(x, 0.86, x + 0.01, 0.86 - hh, 0.05, 0.045), 0.45 + 0.05 * (k % 2), 0.35)
+        S.add(S.limb(x - 0.08, 0.86 - hh * 0.72, x + 0.09, 0.86 - hh * 0.72, 0.04, 0.04), 0.5, 0.35)
+        S.add(S.ellipse(x, 0.86, 0.09, 0.035), 0.4, 0.3)
+    return S.finish()
+
+
+def tall_ship(w=230, h=210, tilt=0.0):
+    """17th-century three-masted sailing ship (generic)."""
+    S = Sculpt(w, h)
+    ca, sa = math.cos(math.radians(tilt)), math.sin(math.radians(tilt))
+
+    def P(x, y):
+        X, Y = x - 0.5, y - 0.6
+        return 0.5 + X * ca - Y * sa, 0.6 + X * sa + Y * ca
+    S.add(S.poly([P(0.04, 0.68), P(0.96, 0.62), P(0.88, 0.82), P(0.16, 0.86)]), 0.32, 0.55)
+    S.add(S.poly([P(0.78, 0.62), P(0.96, 0.6), P(0.94, 0.52), P(0.8, 0.54)]), 0.36, 0.4)
+    S.line([P(0.1, 0.74), P(0.92, 0.7)], 0.012, 0.75)
+    for x, top, sail in ((0.28, 0.12, 0.16), (0.52, 0.04, 0.2), (0.74, 0.16, 0.14)):
+        S.add(S.curve([P(x, 0.68), P(x, top)], 0.014), 0.2, 0.0)
+        for k, frac in enumerate((0.25, 0.55)):
+            y0 = top + (0.64 - top) * frac - 0.08
+            S.add(S.poly([P(x - sail, y0), P(x + sail, y0), P(x + sail * 1.05, y0 + 0.2), P(x - sail * 1.05, y0 + 0.2)]),
+                  0.88 - 0.05 * k, 0.45)
+    S.add(S.curve([P(0.96, 0.6), P(1.0, 0.5)], 0.012), 0.2, 0.0)
+    for k in range(6):
+        S.add(S.ellipse(*P(0.1 + k * 0.16, 0.9), 0.08, 0.04), 0.93, 0.35)
+    return S.finish()

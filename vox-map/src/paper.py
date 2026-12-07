@@ -366,3 +366,31 @@ def taped(spr, seed=0, n=2):
         spr.rgb = spr.rgb * (1 - a) + col * a
         spr.alpha = np.maximum(spr.alpha, tape * 0.9)
     return spr
+
+
+def certificate(title, sub, width=300, seed=0):
+    """Generic engraved certificate / deed: cream paper, ruled border, title text, seal."""
+    t = text_img(title, "caslon_bold", 26, tracking=0.12)
+    if t.shape[1] > width - 60:
+        t = cv2.resize(t, (width - 60, int(t.shape[0] * (width - 60) / t.shape[1])), interpolation=cv2.INTER_AREA)
+    s = text_img(sub, "caslon_italic", 22)
+    h = int(width * 0.7)
+    al = torn_rect(width, h, jag=1.0, seed=seed)
+    rgb = paper_rgb(al.shape, BEIGE, seed)
+    ink_ = np.zeros(al.shape, np.float32)
+    cv2.rectangle(ink_, (14, 14), (width - 6, h - 6), 1.0, 3, cv2.LINE_AA)
+    cv2.rectangle(ink_, (22, 22), (width - 14, h - 14), 1.0, 1, cv2.LINE_AA)
+    y = 40
+    for m in (t, s):
+        if m.shape[1] > width - 60:
+            m = cv2.resize(m, (width - 60, max(1, int(m.shape[0] * (width - 60) / m.shape[1]))),
+                           interpolation=cv2.INTER_AREA)
+        x0 = 4 + (width - m.shape[1]) // 2
+        ink_[y:y + m.shape[0], x0:x0 + m.shape[1]] = np.maximum(ink_[y:y + m.shape[0], x0:x0 + m.shape[1]], m)
+        y += m.shape[0] + 14
+    rng = np.random.default_rng(seed)
+    for yy in range(y + 6, h - 50, 12):
+        ink_[yy:yy + 2, 40:40 + int((width - 90) * rng.uniform(0.7, 1.0))] = 0.6
+    cv2.circle(ink_, (width - 50, h - 46), 22, 1.0, -1, cv2.LINE_AA)
+    rgb = rgb + (INK - rgb) * ink_[..., None]
+    return Sprite(rgb, al)

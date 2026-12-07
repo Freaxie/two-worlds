@@ -1,0 +1,1606 @@
+{
+  "wer_vs_script": 0.05,
+  "heard": "In 1698, a small, poor kingdom tried to build an empire, Scotland. Next door, England already had colonies and an East India company that wanted no Scottish rivals. In 1695, Scotland chartered a trading company of its own. English pressure scared off investors in London and Hamburg. So Scots raised the money themselves. 400 ,000 pounds, an estimated quarter of the nation's liquid wealth. In July, 1698, five ships left Leith with about 1 ,200 settlers bound for Darien on the Isthmus of Panama. They called it New Caledonia and built Fort St. Andrew and New Edinburgh. Then came fever and hunger, and England's colonies were ordered not to help. Within eight months, the colony was abandoned. Only about 300 settlers survived. A second fleet, unaware, arrived to find ruins and then a Spanish siege. In April 1700, they gave up and left. In all, more than 2 ,000 people died, and the money was gone. Seven years later, Scotland's Parliament voted for union with England. The treaty included a payment called the equivalent, and part of it repaid the Darien investors. Scotland's empire ended in a jungle. Its losses were settled by a new country, Great Britain.",
+  "words": [
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s1",
+      "start": 0.0,
+      "end": 0.16,
+      "heard": "In"
+    },
+    {
+      "word": "1698,",
+      "key": "1698",
+      "sentence": "s1",
+      "start": 0.16,
+      "end": 1.02,
+      "heard": "1698,"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s1",
+      "start": 1.42,
+      "end": 1.5,
+      "heard": "a"
+    },
+    {
+      "word": "small,",
+      "key": "small",
+      "sentence": "s1",
+      "start": 1.5,
+      "end": 1.94,
+      "heard": "small,"
+    },
+    {
+      "word": "poor",
+      "key": "poor",
+      "sentence": "s1",
+      "start": 2.06,
+      "end": 2.2,
+      "heard": "poor"
+    },
+    {
+      "word": "kingdom",
+      "key": "kingdom",
+      "sentence": "s1",
+      "start": 2.2,
+      "end": 2.52,
+      "heard": "kingdom"
+    },
+    {
+      "word": "tried",
+      "key": "tried",
+      "sentence": "s1",
+      "start": 2.52,
+      "end": 2.84,
+      "heard": "tried"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s1",
+      "start": 2.84,
+      "end": 2.98,
+      "heard": "to"
+    },
+    {
+      "word": "build",
+      "key": "build",
+      "sentence": "s1",
+      "start": 2.98,
+      "end": 3.14,
+      "heard": "build"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s1",
+      "start": 3.14,
+      "end": 3.3,
+      "heard": "an"
+    },
+    {
+      "word": "empire:",
+      "key": "empire",
+      "sentence": "s1",
+      "start": 3.3,
+      "end": 3.62,
+      "heard": "empire,"
+    },
+    {
+      "word": "Scotland.",
+      "key": "scotland",
+      "sentence": "s1",
+      "start": 4.18,
+      "end": 4.54,
+      "heard": "Scotland."
+    },
+    {
+      "word": "Next",
+      "key": "next",
+      "sentence": "s2",
+      "start": 5.2,
+      "end": 5.44,
+      "heard": "Next"
+    },
+    {
+      "word": "door,",
+      "key": "door",
+      "sentence": "s2",
+      "start": 5.44,
+      "end": 5.74,
+      "heard": "door,"
+    },
+    {
+      "word": "England",
+      "key": "england",
+      "sentence": "s2",
+      "start": 6.0,
+      "end": 6.26,
+      "heard": "England"
+    },
+    {
+      "word": "already",
+      "key": "already",
+      "sentence": "s2",
+      "start": 6.26,
+      "end": 6.64,
+      "heard": "already"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s2",
+      "start": 6.64,
+      "end": 6.88,
+      "heard": "had"
+    },
+    {
+      "word": "colonies,",
+      "key": "colonies",
+      "sentence": "s2",
+      "start": 6.88,
+      "end": 7.36,
+      "heard": "colonies"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s2",
+      "start": 7.36,
+      "end": 7.98,
+      "heard": "and"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s2",
+      "start": 7.98,
+      "end": 8.18,
+      "heard": "an"
+    },
+    {
+      "word": "East",
+      "key": "east",
+      "sentence": "s2",
+      "start": 8.18,
+      "end": 8.4,
+      "heard": "East"
+    },
+    {
+      "word": "India",
+      "key": "india",
+      "sentence": "s2",
+      "start": 8.4,
+      "end": 8.68,
+      "heard": "India"
+    },
+    {
+      "word": "Company",
+      "key": "company",
+      "sentence": "s2",
+      "start": 8.68,
+      "end": 9.1,
+      "heard": "company"
+    },
+    {
+      "word": "that",
+      "key": "that",
+      "sentence": "s2",
+      "start": 9.1,
+      "end": 9.4,
+      "heard": "that"
+    },
+    {
+      "word": "wanted",
+      "key": "wanted",
+      "sentence": "s2",
+      "start": 9.4,
+      "end": 9.66,
+      "heard": "wanted"
+    },
+    {
+      "word": "no",
+      "key": "no",
+      "sentence": "s2",
+      "start": 9.66,
+      "end": 9.96,
+      "heard": "no"
+    },
+    {
+      "word": "Scottish",
+      "key": "scottish",
+      "sentence": "s2",
+      "start": 9.96,
+      "end": 10.4,
+      "heard": "Scottish"
+    },
+    {
+      "word": "rivals.",
+      "key": "rivals",
+      "sentence": "s2",
+      "start": 10.4,
+      "end": 10.78,
+      "heard": "rivals."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s3",
+      "start": 11.4,
+      "end": 11.52,
+      "heard": "In"
+    },
+    {
+      "word": "1695,",
+      "key": "1695",
+      "sentence": "s3",
+      "start": 11.52,
+      "end": 12.5,
+      "heard": "1695,"
+    },
+    {
+      "word": "Scotland",
+      "key": "scotland",
+      "sentence": "s3",
+      "start": 12.96,
+      "end": 13.44,
+      "heard": "Scotland"
+    },
+    {
+      "word": "chartered",
+      "key": "chartered",
+      "sentence": "s3",
+      "start": 13.44,
+      "end": 13.9,
+      "heard": "chartered"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s3",
+      "start": 13.9,
+      "end": 14.06,
+      "heard": "a"
+    },
+    {
+      "word": "trading",
+      "key": "trading",
+      "sentence": "s3",
+      "start": 14.06,
+      "end": 14.32,
+      "heard": "trading"
+    },
+    {
+      "word": "company",
+      "key": "company",
+      "sentence": "s3",
+      "start": 14.32,
+      "end": 14.68,
+      "heard": "company"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s3",
+      "start": 14.68,
+      "end": 14.82,
+      "heard": "of"
+    },
+    {
+      "word": "its",
+      "key": "its",
+      "sentence": "s3",
+      "start": 14.82,
+      "end": 14.96,
+      "heard": "its"
+    },
+    {
+      "word": "own.",
+      "key": "own",
+      "sentence": "s3",
+      "start": 14.96,
+      "end": 15.26,
+      "heard": "own."
+    },
+    {
+      "word": "English",
+      "key": "english",
+      "sentence": "s4",
+      "start": 15.68,
+      "end": 15.98,
+      "heard": "English"
+    },
+    {
+      "word": "pressure",
+      "key": "pressure",
+      "sentence": "s4",
+      "start": 15.98,
+      "end": 16.38,
+      "heard": "pressure"
+    },
+    {
+      "word": "scared",
+      "key": "scared",
+      "sentence": "s4",
+      "start": 16.38,
+      "end": 16.78,
+      "heard": "scared"
+    },
+    {
+      "word": "off",
+      "key": "off",
+      "sentence": "s4",
+      "start": 16.78,
+      "end": 17.0,
+      "heard": "off"
+    },
+    {
+      "word": "investors",
+      "key": "investors",
+      "sentence": "s4",
+      "start": 17.0,
+      "end": 17.44,
+      "heard": "investors"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s4",
+      "start": 17.44,
+      "end": 17.92,
+      "heard": "in"
+    },
+    {
+      "word": "London",
+      "key": "london",
+      "sentence": "s4",
+      "start": 17.92,
+      "end": 18.26,
+      "heard": "London"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s4",
+      "start": 18.26,
+      "end": 18.5,
+      "heard": "and"
+    },
+    {
+      "word": "Hamburg.",
+      "key": "hamburg",
+      "sentence": "s4",
+      "start": 18.5,
+      "end": 18.98,
+      "heard": "Hamburg."
+    },
+    {
+      "word": "So",
+      "key": "so",
+      "sentence": "s5",
+      "start": 19.36,
+      "end": 19.62,
+      "heard": "So"
+    },
+    {
+      "word": "Scots",
+      "key": "scots",
+      "sentence": "s5",
+      "start": 19.62,
+      "end": 20.0,
+      "heard": "Scots"
+    },
+    {
+      "word": "raised",
+      "key": "raised",
+      "sentence": "s5",
+      "start": 20.0,
+      "end": 20.38,
+      "heard": "raised"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s5",
+      "start": 20.38,
+      "end": 20.54,
+      "heard": "the"
+    },
+    {
+      "word": "money",
+      "key": "money",
+      "sentence": "s5",
+      "start": 20.54,
+      "end": 20.72,
+      "heard": "money"
+    },
+    {
+      "word": "themselves:",
+      "key": "themselves",
+      "sentence": "s5",
+      "start": 20.72,
+      "end": 21.34,
+      "heard": "themselves."
+    },
+    {
+      "word": "four",
+      "key": "four",
+      "sentence": "s5",
+      "start": 21.9,
+      "end": 22.32,
+      "heard": "400"
+    },
+    {
+      "word": "hundred",
+      "key": "hundred",
+      "sentence": "s5",
+      "start": 21.9,
+      "end": 22.32,
+      "heard": "400"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s5",
+      "start": 22.32,
+      "end": 22.88,
+      "heard": ",000"
+    },
+    {
+      "word": "pounds,",
+      "key": "pounds",
+      "sentence": "s5",
+      "start": 22.88,
+      "end": 23.26,
+      "heard": "pounds,"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s5",
+      "start": 23.6,
+      "end": 23.78,
+      "heard": "an"
+    },
+    {
+      "word": "estimated",
+      "key": "estimated",
+      "sentence": "s5",
+      "start": 23.78,
+      "end": 24.28,
+      "heard": "estimated"
+    },
+    {
+      "word": "quarter",
+      "key": "quarter",
+      "sentence": "s5",
+      "start": 24.28,
+      "end": 24.68,
+      "heard": "quarter"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s5",
+      "start": 24.68,
+      "end": 24.9,
+      "heard": "of"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s5",
+      "start": 24.9,
+      "end": 25.06,
+      "heard": "the"
+    },
+    {
+      "word": "nation's",
+      "key": "nations",
+      "sentence": "s5",
+      "start": 25.06,
+      "end": 25.6,
+      "heard": "nation's"
+    },
+    {
+      "word": "liquid",
+      "key": "liquid",
+      "sentence": "s5",
+      "start": 25.6,
+      "end": 25.86,
+      "heard": "liquid"
+    },
+    {
+      "word": "wealth.",
+      "key": "wealth",
+      "sentence": "s5",
+      "start": 25.86,
+      "end": 26.2,
+      "heard": "wealth."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s6",
+      "start": 26.2,
+      "end": 26.84,
+      "heard": "In"
+    },
+    {
+      "word": "July",
+      "key": "july",
+      "sentence": "s6",
+      "start": 26.84,
+      "end": 27.18,
+      "heard": "July,"
+    },
+    {
+      "word": "1698,",
+      "key": "1698",
+      "sentence": "s6",
+      "start": 27.34,
+      "end": 28.06,
+      "heard": "1698,"
+    },
+    {
+      "word": "five",
+      "key": "five",
+      "sentence": "s6",
+      "start": 28.56,
+      "end": 28.8,
+      "heard": "five"
+    },
+    {
+      "word": "ships",
+      "key": "ships",
+      "sentence": "s6",
+      "start": 28.8,
+      "end": 29.1,
+      "heard": "ships"
+    },
+    {
+      "word": "left",
+      "key": "left",
+      "sentence": "s6",
+      "start": 29.1,
+      "end": 29.4,
+      "heard": "left"
+    },
+    {
+      "word": "Leith",
+      "key": "leith",
+      "sentence": "s6",
+      "start": 29.4,
+      "end": 29.68,
+      "heard": "Leith"
+    },
+    {
+      "word": "with",
+      "key": "with",
+      "sentence": "s6",
+      "start": 29.68,
+      "end": 29.86,
+      "heard": "with"
+    },
+    {
+      "word": "about",
+      "key": "about",
+      "sentence": "s6",
+      "start": 29.86,
+      "end": 30.1,
+      "heard": "about"
+    },
+    {
+      "word": "twelve",
+      "key": "twelve",
+      "sentence": "s6",
+      "start": 30.1,
+      "end": 30.54,
+      "heard": "1"
+    },
+    {
+      "word": "hundred",
+      "key": "hundred",
+      "sentence": "s6",
+      "start": 30.54,
+      "end": 30.66,
+      "heard": ",200"
+    },
+    {
+      "word": "settlers,",
+      "key": "settlers",
+      "sentence": "s6",
+      "start": 30.66,
+      "end": 31.26,
+      "heard": "settlers"
+    },
+    {
+      "word": "bound",
+      "key": "bound",
+      "sentence": "s6",
+      "start": 31.26,
+      "end": 31.84,
+      "heard": "bound"
+    },
+    {
+      "word": "for",
+      "key": "for",
+      "sentence": "s6",
+      "start": 31.84,
+      "end": 32.12,
+      "heard": "for"
+    },
+    {
+      "word": "Darien,",
+      "key": "darien",
+      "sentence": "s6",
+      "start": 32.12,
+      "end": 32.5,
+      "heard": "Darien"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s6",
+      "start": 32.5,
+      "end": 33.06,
+      "heard": "on"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s6",
+      "start": 33.06,
+      "end": 33.26,
+      "heard": "the"
+    },
+    {
+      "word": "Isthmus",
+      "key": "isthmus",
+      "sentence": "s6",
+      "start": 33.26,
+      "end": 33.58,
+      "heard": "Isthmus"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s6",
+      "start": 33.58,
+      "end": 33.88,
+      "heard": "of"
+    },
+    {
+      "word": "Panama.",
+      "key": "panama",
+      "sentence": "s6",
+      "start": 33.88,
+      "end": 34.24,
+      "heard": "Panama."
+    },
+    {
+      "word": "They",
+      "key": "they",
+      "sentence": "s7",
+      "start": 34.7,
+      "end": 34.88,
+      "heard": "They"
+    },
+    {
+      "word": "called",
+      "key": "called",
+      "sentence": "s7",
+      "start": 34.88,
+      "end": 35.12,
+      "heard": "called"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s7",
+      "start": 35.12,
+      "end": 35.26,
+      "heard": "it"
+    },
+    {
+      "word": "New",
+      "key": "new",
+      "sentence": "s7",
+      "start": 35.26,
+      "end": 35.42,
+      "heard": "New"
+    },
+    {
+      "word": "Caledonia,",
+      "key": "caledonia",
+      "sentence": "s7",
+      "start": 35.42,
+      "end": 36.02,
+      "heard": "Caledonia"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s7",
+      "start": 36.02,
+      "end": 36.58,
+      "heard": "and"
+    },
+    {
+      "word": "built",
+      "key": "built",
+      "sentence": "s7",
+      "start": 36.58,
+      "end": 36.82,
+      "heard": "built"
+    },
+    {
+      "word": "Fort",
+      "key": "fort",
+      "sentence": "s7",
+      "start": 36.82,
+      "end": 37.08,
+      "heard": "Fort"
+    },
+    {
+      "word": "Saint",
+      "key": "saint",
+      "sentence": "s7",
+      "start": 37.08,
+      "end": 37.38,
+      "heard": "St."
+    },
+    {
+      "word": "Andrew",
+      "key": "andrew",
+      "sentence": "s7",
+      "start": 37.5,
+      "end": 37.78,
+      "heard": "Andrew"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s7",
+      "start": 37.78,
+      "end": 38.04,
+      "heard": "and"
+    },
+    {
+      "word": "New",
+      "key": "new",
+      "sentence": "s7",
+      "start": 38.04,
+      "end": 38.2,
+      "heard": "New"
+    },
+    {
+      "word": "Edinburgh.",
+      "key": "edinburgh",
+      "sentence": "s7",
+      "start": 38.2,
+      "end": 38.62,
+      "heard": "Edinburgh."
+    },
+    {
+      "word": "Then",
+      "key": "then",
+      "sentence": "s8",
+      "start": 39.1,
+      "end": 39.34,
+      "heard": "Then"
+    },
+    {
+      "word": "came",
+      "key": "came",
+      "sentence": "s8",
+      "start": 39.34,
+      "end": 39.58,
+      "heard": "came"
+    },
+    {
+      "word": "fever",
+      "key": "fever",
+      "sentence": "s8",
+      "start": 39.58,
+      "end": 39.98,
+      "heard": "fever"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s8",
+      "start": 39.98,
+      "end": 40.32,
+      "heard": "and"
+    },
+    {
+      "word": "hunger.",
+      "key": "hunger",
+      "sentence": "s8",
+      "start": 40.32,
+      "end": 40.66,
+      "heard": "hunger,"
+    },
+    {
+      "word": "And",
+      "key": "and",
+      "sentence": "s8",
+      "start": 40.66,
+      "end": 41.24,
+      "heard": "and"
+    },
+    {
+      "word": "England's",
+      "key": "englands",
+      "sentence": "s8",
+      "start": 41.24,
+      "end": 41.72,
+      "heard": "England's"
+    },
+    {
+      "word": "colonies",
+      "key": "colonies",
+      "sentence": "s8",
+      "start": 41.72,
+      "end": 42.0,
+      "heard": "colonies"
+    },
+    {
+      "word": "were",
+      "key": "were",
+      "sentence": "s8",
+      "start": 42.0,
+      "end": 42.3,
+      "heard": "were"
+    },
+    {
+      "word": "ordered",
+      "key": "ordered",
+      "sentence": "s8",
+      "start": 42.3,
+      "end": 42.6,
+      "heard": "ordered"
+    },
+    {
+      "word": "not",
+      "key": "not",
+      "sentence": "s8",
+      "start": 42.6,
+      "end": 42.86,
+      "heard": "not"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s8",
+      "start": 42.86,
+      "end": 43.04,
+      "heard": "to"
+    },
+    {
+      "word": "help.",
+      "key": "help",
+      "sentence": "s8",
+      "start": 43.04,
+      "end": 43.3,
+      "heard": "help."
+    },
+    {
+      "word": "Within",
+      "key": "within",
+      "sentence": "s9",
+      "start": 43.76,
+      "end": 43.96,
+      "heard": "Within"
+    },
+    {
+      "word": "eight",
+      "key": "eight",
+      "sentence": "s9",
+      "start": 43.96,
+      "end": 44.18,
+      "heard": "eight"
+    },
+    {
+      "word": "months,",
+      "key": "months",
+      "sentence": "s9",
+      "start": 44.18,
+      "end": 44.5,
+      "heard": "months,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s9",
+      "start": 44.76,
+      "end": 44.9,
+      "heard": "the"
+    },
+    {
+      "word": "colony",
+      "key": "colony",
+      "sentence": "s9",
+      "start": 44.9,
+      "end": 45.16,
+      "heard": "colony"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s9",
+      "start": 45.16,
+      "end": 45.44,
+      "heard": "was"
+    },
+    {
+      "word": "abandoned.",
+      "key": "abandoned",
+      "sentence": "s9",
+      "start": 45.44,
+      "end": 45.84,
+      "heard": "abandoned."
+    },
+    {
+      "word": "Only",
+      "key": "only",
+      "sentence": "s9",
+      "start": 46.44,
+      "end": 46.74,
+      "heard": "Only"
+    },
+    {
+      "word": "about",
+      "key": "about",
+      "sentence": "s9",
+      "start": 46.74,
+      "end": 47.1,
+      "heard": "about"
+    },
+    {
+      "word": "three",
+      "key": "three",
+      "sentence": "s9",
+      "start": 47.1,
+      "end": 47.56,
+      "heard": "300"
+    },
+    {
+      "word": "hundred",
+      "key": "hundred",
+      "sentence": "s9",
+      "start": 47.1,
+      "end": 47.56,
+      "heard": "300"
+    },
+    {
+      "word": "settlers",
+      "key": "settlers",
+      "sentence": "s9",
+      "start": 47.56,
+      "end": 48.04,
+      "heard": "settlers"
+    },
+    {
+      "word": "survived.",
+      "key": "survived",
+      "sentence": "s9",
+      "start": 48.04,
+      "end": 48.6,
+      "heard": "survived."
+    },
+    {
+      "word": "A",
+      "key": "a",
+      "sentence": "s10",
+      "start": 49.14,
+      "end": 49.36,
+      "heard": "A"
+    },
+    {
+      "word": "second",
+      "key": "second",
+      "sentence": "s10",
+      "start": 49.36,
+      "end": 49.64,
+      "heard": "second"
+    },
+    {
+      "word": "fleet,",
+      "key": "fleet",
+      "sentence": "s10",
+      "start": 49.64,
+      "end": 49.9,
+      "heard": "fleet,"
+    },
+    {
+      "word": "unaware,",
+      "key": "unaware",
+      "sentence": "s10",
+      "start": 49.98,
+      "end": 50.32,
+      "heard": "unaware,"
+    },
+    {
+      "word": "arrived",
+      "key": "arrived",
+      "sentence": "s10",
+      "start": 50.58,
+      "end": 50.84,
+      "heard": "arrived"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s10",
+      "start": 50.84,
+      "end": 51.14,
+      "heard": "to"
+    },
+    {
+      "word": "find",
+      "key": "find",
+      "sentence": "s10",
+      "start": 51.14,
+      "end": 51.36,
+      "heard": "find"
+    },
+    {
+      "word": "ruins,",
+      "key": "ruins",
+      "sentence": "s10",
+      "start": 51.36,
+      "end": 51.84,
+      "heard": "ruins"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s10",
+      "start": 51.84,
+      "end": 52.34,
+      "heard": "and"
+    },
+    {
+      "word": "then",
+      "key": "then",
+      "sentence": "s10",
+      "start": 52.34,
+      "end": 52.46,
+      "heard": "then"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s10",
+      "start": 52.46,
+      "end": 52.62,
+      "heard": "a"
+    },
+    {
+      "word": "Spanish",
+      "key": "spanish",
+      "sentence": "s10",
+      "start": 52.62,
+      "end": 52.94,
+      "heard": "Spanish"
+    },
+    {
+      "word": "siege.",
+      "key": "siege",
+      "sentence": "s10",
+      "start": 52.94,
+      "end": 53.26,
+      "heard": "siege."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s10",
+      "start": 53.26,
+      "end": 53.96,
+      "heard": "In"
+    },
+    {
+      "word": "April",
+      "key": "april",
+      "sentence": "s10",
+      "start": 53.96,
+      "end": 54.28,
+      "heard": "April"
+    },
+    {
+      "word": "1700,",
+      "key": "1700",
+      "sentence": "s10",
+      "start": 54.28,
+      "end": 54.82,
+      "heard": "1700,"
+    },
+    {
+      "word": "they",
+      "key": "they",
+      "sentence": "s10",
+      "start": 55.14,
+      "end": 55.32,
+      "heard": "they"
+    },
+    {
+      "word": "gave",
+      "key": "gave",
+      "sentence": "s10",
+      "start": 55.32,
+      "end": 55.54,
+      "heard": "gave"
+    },
+    {
+      "word": "up",
+      "key": "up",
+      "sentence": "s10",
+      "start": 55.54,
+      "end": 55.76,
+      "heard": "up"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s10",
+      "start": 55.76,
+      "end": 55.94,
+      "heard": "and"
+    },
+    {
+      "word": "left.",
+      "key": "left",
+      "sentence": "s10",
+      "start": 55.94,
+      "end": 56.26,
+      "heard": "left."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s11",
+      "start": 56.78,
+      "end": 56.88,
+      "heard": "In"
+    },
+    {
+      "word": "all,",
+      "key": "all",
+      "sentence": "s11",
+      "start": 56.88,
+      "end": 57.1,
+      "heard": "all,"
+    },
+    {
+      "word": "more",
+      "key": "more",
+      "sentence": "s11",
+      "start": 57.28,
+      "end": 57.38,
+      "heard": "more"
+    },
+    {
+      "word": "than",
+      "key": "than",
+      "sentence": "s11",
+      "start": 57.38,
+      "end": 57.6,
+      "heard": "than"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s11",
+      "start": 57.6,
+      "end": 57.82,
+      "heard": "2"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s11",
+      "start": 57.82,
+      "end": 58.24,
+      "heard": ",000"
+    },
+    {
+      "word": "people",
+      "key": "people",
+      "sentence": "s11",
+      "start": 58.24,
+      "end": 58.56,
+      "heard": "people"
+    },
+    {
+      "word": "died,",
+      "key": "died",
+      "sentence": "s11",
+      "start": 58.56,
+      "end": 58.92,
+      "heard": "died,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s11",
+      "start": 59.16,
+      "end": 59.38,
+      "heard": "and"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s11",
+      "start": 59.38,
+      "end": 59.5,
+      "heard": "the"
+    },
+    {
+      "word": "money",
+      "key": "money",
+      "sentence": "s11",
+      "start": 59.5,
+      "end": 59.72,
+      "heard": "money"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s11",
+      "start": 59.72,
+      "end": 59.92,
+      "heard": "was"
+    },
+    {
+      "word": "gone.",
+      "key": "gone",
+      "sentence": "s11",
+      "start": 59.92,
+      "end": 60.26,
+      "heard": "gone."
+    },
+    {
+      "word": "Seven",
+      "key": "seven",
+      "sentence": "s12",
+      "start": 60.96,
+      "end": 61.16,
+      "heard": "Seven"
+    },
+    {
+      "word": "years",
+      "key": "years",
+      "sentence": "s12",
+      "start": 61.16,
+      "end": 61.44,
+      "heard": "years"
+    },
+    {
+      "word": "later,",
+      "key": "later",
+      "sentence": "s12",
+      "start": 61.44,
+      "end": 61.8,
+      "heard": "later,"
+    },
+    {
+      "word": "Scotland's",
+      "key": "scotlands",
+      "sentence": "s12",
+      "start": 62.26,
+      "end": 62.76,
+      "heard": "Scotland's"
+    },
+    {
+      "word": "parliament",
+      "key": "parliament",
+      "sentence": "s12",
+      "start": 62.76,
+      "end": 62.96,
+      "heard": "Parliament"
+    },
+    {
+      "word": "voted",
+      "key": "voted",
+      "sentence": "s12",
+      "start": 62.96,
+      "end": 63.44,
+      "heard": "voted"
+    },
+    {
+      "word": "for",
+      "key": "for",
+      "sentence": "s12",
+      "start": 63.44,
+      "end": 63.7,
+      "heard": "for"
+    },
+    {
+      "word": "union",
+      "key": "union",
+      "sentence": "s12",
+      "start": 63.7,
+      "end": 63.94,
+      "heard": "union"
+    },
+    {
+      "word": "with",
+      "key": "with",
+      "sentence": "s12",
+      "start": 63.94,
+      "end": 64.2,
+      "heard": "with"
+    },
+    {
+      "word": "England.",
+      "key": "england",
+      "sentence": "s12",
+      "start": 64.2,
+      "end": 64.6,
+      "heard": "England."
+    },
+    {
+      "word": "The",
+      "key": "the",
+      "sentence": "s13",
+      "start": 65.12,
+      "end": 65.3,
+      "heard": "The"
+    },
+    {
+      "word": "treaty",
+      "key": "treaty",
+      "sentence": "s13",
+      "start": 65.3,
+      "end": 65.56,
+      "heard": "treaty"
+    },
+    {
+      "word": "included",
+      "key": "included",
+      "sentence": "s13",
+      "start": 65.56,
+      "end": 66.06,
+      "heard": "included"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s13",
+      "start": 66.06,
+      "end": 66.24,
+      "heard": "a"
+    },
+    {
+      "word": "payment",
+      "key": "payment",
+      "sentence": "s13",
+      "start": 66.24,
+      "end": 66.54,
+      "heard": "payment"
+    },
+    {
+      "word": "called",
+      "key": "called",
+      "sentence": "s13",
+      "start": 66.54,
+      "end": 66.88,
+      "heard": "called"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s13",
+      "start": 66.88,
+      "end": 67.04,
+      "heard": "the"
+    },
+    {
+      "word": "Equivalent,",
+      "key": "equivalent",
+      "sentence": "s13",
+      "start": 67.04,
+      "end": 67.42,
+      "heard": "equivalent,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s13",
+      "start": 67.92,
+      "end": 68.12,
+      "heard": "and"
+    },
+    {
+      "word": "part",
+      "key": "part",
+      "sentence": "s13",
+      "start": 68.12,
+      "end": 68.36,
+      "heard": "part"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s13",
+      "start": 68.36,
+      "end": 68.5,
+      "heard": "of"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s13",
+      "start": 68.5,
+      "end": 68.64,
+      "heard": "it"
+    },
+    {
+      "word": "repaid",
+      "key": "repaid",
+      "sentence": "s13",
+      "start": 68.64,
+      "end": 69.06,
+      "heard": "repaid"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s13",
+      "start": 69.06,
+      "end": 69.28,
+      "heard": "the"
+    },
+    {
+      "word": "Darien",
+      "key": "darien",
+      "sentence": "s13",
+      "start": 69.28,
+      "end": 69.6,
+      "heard": "Darien"
+    },
+    {
+      "word": "investors.",
+      "key": "investors",
+      "sentence": "s13",
+      "start": 69.6,
+      "end": 70.14,
+      "heard": "investors."
+    },
+    {
+      "word": "Scotland's",
+      "key": "scotlands",
+      "sentence": "s14",
+      "start": 70.88,
+      "end": 71.4,
+      "heard": "Scotland's"
+    },
+    {
+      "word": "empire",
+      "key": "empire",
+      "sentence": "s14",
+      "start": 71.4,
+      "end": 71.74,
+      "heard": "empire"
+    },
+    {
+      "word": "ended",
+      "key": "ended",
+      "sentence": "s14",
+      "start": 71.74,
+      "end": 72.16,
+      "heard": "ended"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s14",
+      "start": 72.16,
+      "end": 72.36,
+      "heard": "in"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s14",
+      "start": 72.36,
+      "end": 72.52,
+      "heard": "a"
+    },
+    {
+      "word": "jungle.",
+      "key": "jungle",
+      "sentence": "s14",
+      "start": 72.52,
+      "end": 72.8,
+      "heard": "jungle."
+    },
+    {
+      "word": "Its",
+      "key": "its",
+      "sentence": "s14",
+      "start": 73.4,
+      "end": 73.56,
+      "heard": "Its"
+    },
+    {
+      "word": "losses",
+      "key": "losses",
+      "sentence": "s14",
+      "start": 73.56,
+      "end": 73.92,
+      "heard": "losses"
+    },
+    {
+      "word": "were",
+      "key": "were",
+      "sentence": "s14",
+      "start": 73.92,
+      "end": 74.18,
+      "heard": "were"
+    },
+    {
+      "word": "settled",
+      "key": "settled",
+      "sentence": "s14",
+      "start": 74.18,
+      "end": 74.46,
+      "heard": "settled"
+    },
+    {
+      "word": "by",
+      "key": "by",
+      "sentence": "s14",
+      "start": 74.46,
+      "end": 74.7,
+      "heard": "by"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s14",
+      "start": 74.7,
+      "end": 74.82,
+      "heard": "a"
+    },
+    {
+      "word": "new",
+      "key": "new",
+      "sentence": "s14",
+      "start": 74.82,
+      "end": 74.94,
+      "heard": "new"
+    },
+    {
+      "word": "country:",
+      "key": "country",
+      "sentence": "s14",
+      "start": 74.94,
+      "end": 75.4,
+      "heard": "country,"
+    },
+    {
+      "word": "Great",
+      "key": "great",
+      "sentence": "s14",
+      "start": 75.84,
+      "end": 75.98,
+      "heard": "Great"
+    },
+    {
+      "word": "Britain.",
+      "key": "britain",
+      "sentence": "s14",
+      "start": 75.98,
+      "end": 76.28,
+      "heard": "Britain."
+    }
+  ]
+}
