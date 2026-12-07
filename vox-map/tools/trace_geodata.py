@@ -13,17 +13,18 @@ NE, OUT = sys.argv[1], sys.argv[2]
 CB = tuple(float(v) for v in sys.argv[3].split(",")) if len(sys.argv) > 3 else (-12, 8, 122, 89.5)
 CLIP = box(*CB)                     # beyond the map extent
 TOL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.03   # degrees
+MIN_AREA = float(sys.argv[5]) if len(sys.argv) > 5 else 0.02
 RIVERS = set() if len(sys.argv) > 3 else {"Volga", "Kama", "Oka", "Don", "Donets", "Ural", "Ile", "Syr  Darya", "Amu  Darya",
           "Ertis", "Irtysh", "Dnipro", "Dnepre", "Kuban", "Daugava", "Dniester", "Neva",
           "Ob", "Tobol", "Esil", "Khopr", "Sura", "Belaya"}
-LAKES = {"Lake Victoria", "Lake Baikal", "Lake Tanganyika", "Lake Ladoga", "Lake Onega", "Lake Balkhash", "Issyk-Kul", "Lake Zaysan", "Alakol"}
+LAKES = {"Lake Superior", "Lake Michigan", "Lake Huron", "Lake Erie", "Lake Ontario", "Lake Winnipeg", "Great Slave Lake", "Great Bear Lake", "Lake Victoria", "Lake Baikal", "Lake Tanganyika", "Lake Ladoga", "Lake Onega", "Lake Balkhash", "Issyk-Kul", "Lake Zaysan", "Alakol"}
 
 
 def rings(geom):
     out = []
     polys = [geom] if geom.geom_type == "Polygon" else list(getattr(geom, "geoms", []))
     for p in polys:
-        if p.geom_type != "Polygon" or p.area < 0.02:
+        if p.geom_type != "Polygon" or p.area < MIN_AREA:
             continue
         out.append({"outer": [(round(x, 3), round(y, 3)) for x, y in p.exterior.coords],
                     "holes": [[(round(x, 3), round(y, 3)) for x, y in h.coords]

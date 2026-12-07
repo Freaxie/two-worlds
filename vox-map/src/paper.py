@@ -263,3 +263,106 @@ def sheet(text, size=46, highlight_word=None, seed=0):
         x1 = x0 + f.getlength(highlight_word)
         hl = (x0 + 26, x1 + 26, 4 + pad_y + asc * 0.62 + 26)   # + Sprite PAD
     return Sprite(rgb, al), hl
+
+
+# ------------------------------------------------------------------ richer collage pieces
+def clipping(headline, sub="", width=520, seed=0):
+    """Torn newspaper clipping: newsprint, bold headline, ruled text columns (generic)."""
+    rng = np.random.default_rng(seed)
+    hf = text_img(headline, "anton", 54, tracking=0.03)
+    hh, hw = hf.shape
+    if hw > width - 40:
+        hf = cv2.resize(hf, (width - 40, int(hh * (width - 40) / hw)), interpolation=cv2.INTER_AREA)
+        hh, hw = hf.shape
+    sf_ = text_img(sub, "caslon_italic", 26) if sub else np.zeros((1, 1), np.float32)
+    h = 30 + hh + 18 + (sf_.shape[0] + 14 if sub else 0) + 120
+    al = torn_rect(width, h, jag=5.0, seed=seed)
+    news = np.array([226, 220, 204], np.float32)
+    rgb = paper_rgb(al.shape, news, seed)
+    ink_ = np.zeros(al.shape, np.float32)
+    y = 4 + 26
+    ink_[y:y + hh, 4 + (width - hw) // 2:4 + (width - hw) // 2 + hw] = hf
+    y += hh + 12
+    ink_[y:y + 3, 24:width - 16] = 0.9
+    y += 12
+    if sub:
+        sh, sw = sf_.shape
+        ink_[y:y + sh, 4 + (width - sw) // 2:4 + (width - sw) // 2 + sw] = sf_
+        y += sh + 12
+    cols = 3
+    cw = (width - 60) // cols
+    for c in range(cols):
+        x0 = 24 + c * (cw + 8)
+        for yy in range(y, h - 10, 11):
+            ln = int(cw * rng.uniform(0.75, 1.0))
+            ink_[yy:yy + 3, x0:x0 + ln] = 0.55
+    rgb = rgb + (INK - rgb) * ink_[..., None]
+    return Sprite(rgb, al)
+
+
+def stamp(top, value, seed=0, w=150, h=180):
+    """Generic postage stamp with perforated edges and an engraved ship vignette."""
+    import figures as F
+    pad = 14
+    al = np.zeros((h + 8, w + 8), np.float32)
+    al[4:4 + h, 4:4 + w] = 1
+    r = 6
+    for x in range(4, w + 4, 2 * r + 4):
+        for y in (4, h + 3):
+            cv2.circle(al, (x + r, y), r, 0, -1, cv2.LINE_AA)
+    for y in range(4, h + 4, 2 * r + 4):
+        for x in (4, w + 3):
+            cv2.circle(al, (x, y + r), r, 0, -1, cv2.LINE_AA)
+    rgb = paper_rgb(al.shape, BEIGE, seed)
+    ink_ = np.zeros(al.shape, np.float32)
+    cv2.rectangle(ink_, (4 + pad, 4 + pad), (4 + w - pad, 4 + h - pad), 1.0, 3, cv2.LINE_AA)
+    t, a = F.ship_vignette()
+    t = cv2.resize(t, (w - 2 * pad - 16, int((w - 2 * pad - 16) * t.shape[0] / t.shape[1])))
+    a = cv2.resize(a, (t.shape[1], t.shape[0]))
+    vy = 4 + pad + 40
+    ink_[vy:vy + t.shape[0], 4 + pad + 8:4 + pad + 8 + t.shape[1]] = np.maximum(
+        ink_[vy:vy + t.shape[0], 4 + pad + 8:4 + pad + 8 + t.shape[1]], (1 - t) * a)
+    for txt, yy, sz in ((top, 4 + pad + 10, 17), (value, 4 + h - pad - 36, 26)):
+        m = text_img(txt, "caslon_bold", sz, tracking=0.08)
+        lim = w - 2 * pad - 10
+        if m.shape[1] > lim:
+            m = cv2.resize(m, (lim, max(1, int(m.shape[0] * lim / m.shape[1]))), interpolation=cv2.INTER_AREA)
+        mh, mw = m.shape
+        x0 = 4 + (w - mw) // 2
+        ink_[yy:yy + mh, x0:x0 + mw] = np.maximum(ink_[yy:yy + mh, x0:x0 + mw], m)
+    rgb = rgb + (INK - rgb) * ink_[..., None]
+    return Sprite(rgb, al)
+
+
+def ballot(seed=0, w=230, h=150):
+    """Generic referendum slip: JA / NEJ boxes, a marker cross in JA."""
+    al = torn_rect(w, h, jag=1.0, seed=seed)
+    rgb = paper_rgb(al.shape, BEIGE, seed)
+    ink_ = np.zeros(al.shape, np.float32)
+    for k, word in enumerate(("JA", "NEJ")):
+        y = 26 + k * 58
+        cv2.rectangle(ink_, (28, y), (70, y + 42), 1.0, 3, cv2.LINE_AA)
+        m = text_img(word, "caslon_bold", 34)
+        ink_[y + 4:y + 4 + m.shape[0], 92:92 + m.shape[1]] = m
+    cv2.line(ink_, (24, 22), (76, 72), 1.0, 6, cv2.LINE_AA)
+    cv2.line(ink_, (76, 22), (26, 74), 1.0, 6, cv2.LINE_AA)
+    rgb = rgb + (INK - rgb) * ink_[..., None]
+    return Sprite(rgb, al)
+
+
+def taped(spr, seed=0, n=2):
+    """Add translucent masking-tape strips across a sprite's top corners."""
+    rng = np.random.default_rng(seed)
+    h, w = spr.alpha.shape
+    for k in range(n):
+        tw, th = int(rng.uniform(70, 95)), 26
+        tape = np.zeros((h, w), np.float32)
+        cx = PAD + (40 if k == 0 else w - 2 * PAD - 40)
+        cy = PAD + 4
+        box = cv2.boxPoints(((cx, cy), (tw, th), rng.uniform(-35, 35) * (1 if k == 0 else -1)))
+        cv2.fillPoly(tape, [np.round(box * 8).astype(np.int32)], 1.0, cv2.LINE_AA, 3)
+        col = np.array([226, 214, 178], np.float32)
+        a = tape[..., None] * 0.62
+        spr.rgb = spr.rgb * (1 - a) + col * a
+        spr.alpha = np.maximum(spr.alpha, tape * 0.9)
+    return spr

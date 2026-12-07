@@ -1,0 +1,1422 @@
+{
+  "wer_vs_script": 0.06779661016949153,
+  "heard": "In 1917, the United States paid $25 million in gold for three small islands. They were the Danish West Indies, St. Thomas, St. John, and St. Croix. They belonged to Denmark, seven and a half thousand kilometers away. America had tried to buy them before. In 1902, Denmark's upper house split 32 to 32, and the sale collapsed. Then came the First World War, and a fear that Germany might take the islands for its navy. On the 4th of August, 1916, the two countries signed a treaty in New York. That December, Danish voters approved the sale, 64 percent to 36. On the 31st of March, 1917, the islands changed hands. Six days later, America entered the war. But the deal had a footnote. The same day the treaty was signed, America declared it would not object to Denmark extending its interests to the whole of Greenland. In 1933, an international court ruled that the whole island was Danish. Three tropical islands sold for gold, and in the fine print, the biggest island on earth.",
+  "words": [
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s1",
+      "start": 0.0,
+      "end": 0.16,
+      "heard": "In"
+    },
+    {
+      "word": "1917,",
+      "key": "1917",
+      "sentence": "s1",
+      "start": 0.16,
+      "end": 0.96,
+      "heard": "1917,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s1",
+      "start": 1.46,
+      "end": 1.68,
+      "heard": "the"
+    },
+    {
+      "word": "United",
+      "key": "united",
+      "sentence": "s1",
+      "start": 1.68,
+      "end": 1.98,
+      "heard": "United"
+    },
+    {
+      "word": "States",
+      "key": "states",
+      "sentence": "s1",
+      "start": 1.98,
+      "end": 2.42,
+      "heard": "States"
+    },
+    {
+      "word": "paid",
+      "key": "paid",
+      "sentence": "s1",
+      "start": 2.42,
+      "end": 2.74,
+      "heard": "paid"
+    },
+    {
+      "word": "twenty-five",
+      "key": "twentyfive",
+      "sentence": "s1",
+      "start": 2.74,
+      "end": 3.28,
+      "heard": "$25"
+    },
+    {
+      "word": "million",
+      "key": "million",
+      "sentence": "s1",
+      "start": 3.28,
+      "end": 3.7,
+      "heard": "million"
+    },
+    {
+      "word": "dollars",
+      "key": "dollars",
+      "sentence": "s1",
+      "start": 3.264,
+      "end": 3.672,
+      "interpolated": true
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s1",
+      "start": 3.7,
+      "end": 4.24,
+      "heard": "in"
+    },
+    {
+      "word": "gold",
+      "key": "gold",
+      "sentence": "s1",
+      "start": 4.24,
+      "end": 4.58,
+      "heard": "gold"
+    },
+    {
+      "word": "for",
+      "key": "for",
+      "sentence": "s1",
+      "start": 4.58,
+      "end": 5.0,
+      "heard": "for"
+    },
+    {
+      "word": "three",
+      "key": "three",
+      "sentence": "s1",
+      "start": 5.0,
+      "end": 5.24,
+      "heard": "three"
+    },
+    {
+      "word": "small",
+      "key": "small",
+      "sentence": "s1",
+      "start": 5.24,
+      "end": 5.58,
+      "heard": "small"
+    },
+    {
+      "word": "islands.",
+      "key": "islands",
+      "sentence": "s1",
+      "start": 5.58,
+      "end": 6.02,
+      "heard": "islands."
+    },
+    {
+      "word": "They",
+      "key": "they",
+      "sentence": "s2",
+      "start": 6.52,
+      "end": 6.62,
+      "heard": "They"
+    },
+    {
+      "word": "were",
+      "key": "were",
+      "sentence": "s2",
+      "start": 6.62,
+      "end": 6.7,
+      "heard": "were"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s2",
+      "start": 6.7,
+      "end": 6.82,
+      "heard": "the"
+    },
+    {
+      "word": "Danish",
+      "key": "danish",
+      "sentence": "s2",
+      "start": 6.82,
+      "end": 7.12,
+      "heard": "Danish"
+    },
+    {
+      "word": "West",
+      "key": "west",
+      "sentence": "s2",
+      "start": 7.12,
+      "end": 7.38,
+      "heard": "West"
+    },
+    {
+      "word": "Indies:",
+      "key": "indies",
+      "sentence": "s2",
+      "start": 7.38,
+      "end": 7.68,
+      "heard": "Indies,"
+    },
+    {
+      "word": "Saint",
+      "key": "saint",
+      "sentence": "s2",
+      "start": 8.22,
+      "end": 8.34,
+      "heard": "St."
+    },
+    {
+      "word": "Thomas,",
+      "key": "thomas",
+      "sentence": "s2",
+      "start": 8.44,
+      "end": 8.68,
+      "heard": "Thomas,"
+    },
+    {
+      "word": "Saint",
+      "key": "saint",
+      "sentence": "s2",
+      "start": 9.02,
+      "end": 9.18,
+      "heard": "St."
+    },
+    {
+      "word": "John",
+      "key": "john",
+      "sentence": "s2",
+      "start": 9.34,
+      "end": 9.48,
+      "heard": "John,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s2",
+      "start": 9.58,
+      "end": 9.72,
+      "heard": "and"
+    },
+    {
+      "word": "Saint",
+      "key": "saint",
+      "sentence": "s2",
+      "start": 9.72,
+      "end": 9.92,
+      "heard": "St."
+    },
+    {
+      "word": "Croix.",
+      "key": "croix",
+      "sentence": "s2",
+      "start": 10.08,
+      "end": 10.24,
+      "heard": "Croix."
+    },
+    {
+      "word": "They",
+      "key": "they",
+      "sentence": "s3",
+      "start": 10.66,
+      "end": 10.82,
+      "heard": "They"
+    },
+    {
+      "word": "belonged",
+      "key": "belonged",
+      "sentence": "s3",
+      "start": 10.82,
+      "end": 11.16,
+      "heard": "belonged"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s3",
+      "start": 11.16,
+      "end": 11.46,
+      "heard": "to"
+    },
+    {
+      "word": "Denmark,",
+      "key": "denmark",
+      "sentence": "s3",
+      "start": 11.46,
+      "end": 11.94,
+      "heard": "Denmark,"
+    },
+    {
+      "word": "seven",
+      "key": "seven",
+      "sentence": "s3",
+      "start": 12.44,
+      "end": 12.58,
+      "heard": "seven"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s3",
+      "start": 12.58,
+      "end": 12.7,
+      "heard": "and"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s3",
+      "start": 12.7,
+      "end": 12.86,
+      "heard": "a"
+    },
+    {
+      "word": "half",
+      "key": "half",
+      "sentence": "s3",
+      "start": 12.86,
+      "end": 12.98,
+      "heard": "half"
+    },
+    {
+      "word": "thousand",
+      "key": "thousand",
+      "sentence": "s3",
+      "start": 12.98,
+      "end": 13.44,
+      "heard": "thousand"
+    },
+    {
+      "word": "kilometres",
+      "key": "kilometres",
+      "sentence": "s3",
+      "start": 13.44,
+      "end": 13.86,
+      "heard": "kilometers"
+    },
+    {
+      "word": "away.",
+      "key": "away",
+      "sentence": "s3",
+      "start": 13.86,
+      "end": 14.34,
+      "heard": "away."
+    },
+    {
+      "word": "America",
+      "key": "america",
+      "sentence": "s4",
+      "start": 14.86,
+      "end": 15.26,
+      "heard": "America"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s4",
+      "start": 15.26,
+      "end": 15.52,
+      "heard": "had"
+    },
+    {
+      "word": "tried",
+      "key": "tried",
+      "sentence": "s4",
+      "start": 15.52,
+      "end": 15.74,
+      "heard": "tried"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s4",
+      "start": 15.74,
+      "end": 15.9,
+      "heard": "to"
+    },
+    {
+      "word": "buy",
+      "key": "buy",
+      "sentence": "s4",
+      "start": 15.9,
+      "end": 16.04,
+      "heard": "buy"
+    },
+    {
+      "word": "them",
+      "key": "them",
+      "sentence": "s4",
+      "start": 16.04,
+      "end": 16.2,
+      "heard": "them"
+    },
+    {
+      "word": "before.",
+      "key": "before",
+      "sentence": "s4",
+      "start": 16.2,
+      "end": 16.58,
+      "heard": "before."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s5",
+      "start": 17.0,
+      "end": 17.18,
+      "heard": "In"
+    },
+    {
+      "word": "1902,",
+      "key": "1902",
+      "sentence": "s5",
+      "start": 17.18,
+      "end": 17.76,
+      "heard": "1902,"
+    },
+    {
+      "word": "Denmark's",
+      "key": "denmarks",
+      "sentence": "s5",
+      "start": 18.3,
+      "end": 18.72,
+      "heard": "Denmark's"
+    },
+    {
+      "word": "upper",
+      "key": "upper",
+      "sentence": "s5",
+      "start": 18.72,
+      "end": 18.94,
+      "heard": "upper"
+    },
+    {
+      "word": "house",
+      "key": "house",
+      "sentence": "s5",
+      "start": 18.94,
+      "end": 19.2,
+      "heard": "house"
+    },
+    {
+      "word": "split",
+      "key": "split",
+      "sentence": "s5",
+      "start": 19.2,
+      "end": 19.5,
+      "heard": "split"
+    },
+    {
+      "word": "thirty-two",
+      "key": "thirtytwo",
+      "sentence": "s5",
+      "start": 19.5,
+      "end": 19.96,
+      "heard": "32"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s5",
+      "start": 19.96,
+      "end": 20.16,
+      "heard": "to"
+    },
+    {
+      "word": "thirty-two,",
+      "key": "thirtytwo",
+      "sentence": "s5",
+      "start": 20.16,
+      "end": 20.56,
+      "heard": "32,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s5",
+      "start": 20.88,
+      "end": 21.14,
+      "heard": "and"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s5",
+      "start": 21.14,
+      "end": 21.28,
+      "heard": "the"
+    },
+    {
+      "word": "sale",
+      "key": "sale",
+      "sentence": "s5",
+      "start": 21.28,
+      "end": 21.5,
+      "heard": "sale"
+    },
+    {
+      "word": "collapsed.",
+      "key": "collapsed",
+      "sentence": "s5",
+      "start": 21.5,
+      "end": 22.04,
+      "heard": "collapsed."
+    },
+    {
+      "word": "Then",
+      "key": "then",
+      "sentence": "s6",
+      "start": 22.52,
+      "end": 22.72,
+      "heard": "Then"
+    },
+    {
+      "word": "came",
+      "key": "came",
+      "sentence": "s6",
+      "start": 22.72,
+      "end": 22.96,
+      "heard": "came"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s6",
+      "start": 22.96,
+      "end": 23.12,
+      "heard": "the"
+    },
+    {
+      "word": "First",
+      "key": "first",
+      "sentence": "s6",
+      "start": 23.12,
+      "end": 23.38,
+      "heard": "First"
+    },
+    {
+      "word": "World",
+      "key": "world",
+      "sentence": "s6",
+      "start": 23.38,
+      "end": 23.68,
+      "heard": "World"
+    },
+    {
+      "word": "War,",
+      "key": "war",
+      "sentence": "s6",
+      "start": 23.68,
+      "end": 24.02,
+      "heard": "War,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s6",
+      "start": 24.06,
+      "end": 24.48,
+      "heard": "and"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s6",
+      "start": 24.48,
+      "end": 24.62,
+      "heard": "a"
+    },
+    {
+      "word": "fear",
+      "key": "fear",
+      "sentence": "s6",
+      "start": 24.62,
+      "end": 24.82,
+      "heard": "fear"
+    },
+    {
+      "word": "that",
+      "key": "that",
+      "sentence": "s6",
+      "start": 24.82,
+      "end": 25.02,
+      "heard": "that"
+    },
+    {
+      "word": "Germany",
+      "key": "germany",
+      "sentence": "s6",
+      "start": 25.02,
+      "end": 25.4,
+      "heard": "Germany"
+    },
+    {
+      "word": "might",
+      "key": "might",
+      "sentence": "s6",
+      "start": 25.4,
+      "end": 25.66,
+      "heard": "might"
+    },
+    {
+      "word": "take",
+      "key": "take",
+      "sentence": "s6",
+      "start": 25.66,
+      "end": 25.88,
+      "heard": "take"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s6",
+      "start": 25.88,
+      "end": 26.1,
+      "heard": "the"
+    },
+    {
+      "word": "islands",
+      "key": "islands",
+      "sentence": "s6",
+      "start": 26.1,
+      "end": 26.4,
+      "heard": "islands"
+    },
+    {
+      "word": "for",
+      "key": "for",
+      "sentence": "s6",
+      "start": 26.4,
+      "end": 26.62,
+      "heard": "for"
+    },
+    {
+      "word": "its",
+      "key": "its",
+      "sentence": "s6",
+      "start": 26.62,
+      "end": 26.78,
+      "heard": "its"
+    },
+    {
+      "word": "navy.",
+      "key": "navy",
+      "sentence": "s6",
+      "start": 26.78,
+      "end": 27.08,
+      "heard": "navy."
+    },
+    {
+      "word": "On",
+      "key": "on",
+      "sentence": "s7",
+      "start": 27.08,
+      "end": 27.76,
+      "heard": "On"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s7",
+      "start": 27.76,
+      "end": 27.9,
+      "heard": "the"
+    },
+    {
+      "word": "fourth",
+      "key": "fourth",
+      "sentence": "s7",
+      "start": 27.9,
+      "end": 28.18,
+      "heard": "4th"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s7",
+      "start": 28.18,
+      "end": 28.24,
+      "heard": "of"
+    },
+    {
+      "word": "August",
+      "key": "august",
+      "sentence": "s7",
+      "start": 28.24,
+      "end": 28.52,
+      "heard": "August,"
+    },
+    {
+      "word": "1916,",
+      "key": "1916",
+      "sentence": "s7",
+      "start": 28.68,
+      "end": 29.34,
+      "heard": "1916,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s7",
+      "start": 29.86,
+      "end": 29.98,
+      "heard": "the"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s7",
+      "start": 29.98,
+      "end": 30.2,
+      "heard": "two"
+    },
+    {
+      "word": "countries",
+      "key": "countries",
+      "sentence": "s7",
+      "start": 30.2,
+      "end": 30.6,
+      "heard": "countries"
+    },
+    {
+      "word": "signed",
+      "key": "signed",
+      "sentence": "s7",
+      "start": 30.6,
+      "end": 30.86,
+      "heard": "signed"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s7",
+      "start": 30.86,
+      "end": 31.04,
+      "heard": "a"
+    },
+    {
+      "word": "treaty",
+      "key": "treaty",
+      "sentence": "s7",
+      "start": 31.04,
+      "end": 31.24,
+      "heard": "treaty"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s7",
+      "start": 31.24,
+      "end": 31.46,
+      "heard": "in"
+    },
+    {
+      "word": "New",
+      "key": "new",
+      "sentence": "s7",
+      "start": 31.46,
+      "end": 31.6,
+      "heard": "New"
+    },
+    {
+      "word": "York.",
+      "key": "york",
+      "sentence": "s7",
+      "start": 31.6,
+      "end": 31.88,
+      "heard": "York."
+    },
+    {
+      "word": "That",
+      "key": "that",
+      "sentence": "s8",
+      "start": 32.4,
+      "end": 32.54,
+      "heard": "That"
+    },
+    {
+      "word": "December,",
+      "key": "december",
+      "sentence": "s8",
+      "start": 32.54,
+      "end": 32.98,
+      "heard": "December,"
+    },
+    {
+      "word": "Danish",
+      "key": "danish",
+      "sentence": "s8",
+      "start": 33.36,
+      "end": 33.58,
+      "heard": "Danish"
+    },
+    {
+      "word": "voters",
+      "key": "voters",
+      "sentence": "s8",
+      "start": 33.58,
+      "end": 33.94,
+      "heard": "voters"
+    },
+    {
+      "word": "approved",
+      "key": "approved",
+      "sentence": "s8",
+      "start": 33.94,
+      "end": 34.36,
+      "heard": "approved"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s8",
+      "start": 34.36,
+      "end": 34.54,
+      "heard": "the"
+    },
+    {
+      "word": "sale,",
+      "key": "sale",
+      "sentence": "s8",
+      "start": 34.54,
+      "end": 34.88,
+      "heard": "sale,"
+    },
+    {
+      "word": "sixty-four",
+      "key": "sixtyfour",
+      "sentence": "s8",
+      "start": 35.32,
+      "end": 35.74,
+      "heard": "64"
+    },
+    {
+      "word": "percent",
+      "key": "percent",
+      "sentence": "s8",
+      "start": 35.74,
+      "end": 36.14,
+      "heard": "percent"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s8",
+      "start": 36.14,
+      "end": 36.38,
+      "heard": "to"
+    },
+    {
+      "word": "thirty-six.",
+      "key": "thirtysix",
+      "sentence": "s8",
+      "start": 36.38,
+      "end": 36.72,
+      "heard": "36."
+    },
+    {
+      "word": "On",
+      "key": "on",
+      "sentence": "s9",
+      "start": 37.34,
+      "end": 37.62,
+      "heard": "On"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s9",
+      "start": 37.62,
+      "end": 37.76,
+      "heard": "the"
+    },
+    {
+      "word": "thirty-first",
+      "key": "thirtyfirst",
+      "sentence": "s9",
+      "start": 37.76,
+      "end": 38.4,
+      "heard": "31st"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s9",
+      "start": 38.4,
+      "end": 38.46,
+      "heard": "of"
+    },
+    {
+      "word": "March",
+      "key": "march",
+      "sentence": "s9",
+      "start": 38.46,
+      "end": 38.72,
+      "heard": "March,"
+    },
+    {
+      "word": "1917,",
+      "key": "1917",
+      "sentence": "s9",
+      "start": 38.88,
+      "end": 39.5,
+      "heard": "1917,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s9",
+      "start": 40.08,
+      "end": 40.2,
+      "heard": "the"
+    },
+    {
+      "word": "islands",
+      "key": "islands",
+      "sentence": "s9",
+      "start": 40.2,
+      "end": 40.54,
+      "heard": "islands"
+    },
+    {
+      "word": "changed",
+      "key": "changed",
+      "sentence": "s9",
+      "start": 40.54,
+      "end": 41.0,
+      "heard": "changed"
+    },
+    {
+      "word": "hands.",
+      "key": "hands",
+      "sentence": "s9",
+      "start": 41.0,
+      "end": 41.4,
+      "heard": "hands."
+    },
+    {
+      "word": "Six",
+      "key": "six",
+      "sentence": "s9",
+      "start": 42.08,
+      "end": 42.26,
+      "heard": "Six"
+    },
+    {
+      "word": "days",
+      "key": "days",
+      "sentence": "s9",
+      "start": 42.26,
+      "end": 42.52,
+      "heard": "days"
+    },
+    {
+      "word": "later,",
+      "key": "later",
+      "sentence": "s9",
+      "start": 42.52,
+      "end": 42.92,
+      "heard": "later,"
+    },
+    {
+      "word": "America",
+      "key": "america",
+      "sentence": "s9",
+      "start": 43.28,
+      "end": 43.58,
+      "heard": "America"
+    },
+    {
+      "word": "entered",
+      "key": "entered",
+      "sentence": "s9",
+      "start": 43.58,
+      "end": 43.92,
+      "heard": "entered"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s9",
+      "start": 43.92,
+      "end": 44.12,
+      "heard": "the"
+    },
+    {
+      "word": "war.",
+      "key": "war",
+      "sentence": "s9",
+      "start": 44.12,
+      "end": 44.36,
+      "heard": "war."
+    },
+    {
+      "word": "But",
+      "key": "but",
+      "sentence": "s10",
+      "start": 44.58,
+      "end": 44.92,
+      "heard": "But"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s10",
+      "start": 44.92,
+      "end": 45.04,
+      "heard": "the"
+    },
+    {
+      "word": "deal",
+      "key": "deal",
+      "sentence": "s10",
+      "start": 45.04,
+      "end": 45.24,
+      "heard": "deal"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s10",
+      "start": 45.24,
+      "end": 45.44,
+      "heard": "had"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s10",
+      "start": 45.44,
+      "end": 45.58,
+      "heard": "a"
+    },
+    {
+      "word": "footnote:",
+      "key": "footnote",
+      "sentence": "s10",
+      "start": 45.58,
+      "end": 45.88,
+      "heard": "footnote."
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s10",
+      "start": 46.44,
+      "end": 46.66,
+      "heard": "The"
+    },
+    {
+      "word": "same",
+      "key": "same",
+      "sentence": "s10",
+      "start": 46.66,
+      "end": 46.92,
+      "heard": "same"
+    },
+    {
+      "word": "day",
+      "key": "day",
+      "sentence": "s10",
+      "start": 46.92,
+      "end": 47.1,
+      "heard": "day"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s10",
+      "start": 47.1,
+      "end": 47.28,
+      "heard": "the"
+    },
+    {
+      "word": "treaty",
+      "key": "treaty",
+      "sentence": "s10",
+      "start": 47.28,
+      "end": 47.48,
+      "heard": "treaty"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s10",
+      "start": 47.48,
+      "end": 47.74,
+      "heard": "was"
+    },
+    {
+      "word": "signed,",
+      "key": "signed",
+      "sentence": "s10",
+      "start": 47.74,
+      "end": 48.08,
+      "heard": "signed,"
+    },
+    {
+      "word": "America",
+      "key": "america",
+      "sentence": "s10",
+      "start": 48.46,
+      "end": 48.86,
+      "heard": "America"
+    },
+    {
+      "word": "declared",
+      "key": "declared",
+      "sentence": "s10",
+      "start": 48.86,
+      "end": 49.28,
+      "heard": "declared"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s10",
+      "start": 49.28,
+      "end": 49.44,
+      "heard": "it"
+    },
+    {
+      "word": "would",
+      "key": "would",
+      "sentence": "s10",
+      "start": 49.44,
+      "end": 49.58,
+      "heard": "would"
+    },
+    {
+      "word": "not",
+      "key": "not",
+      "sentence": "s10",
+      "start": 49.58,
+      "end": 49.78,
+      "heard": "not"
+    },
+    {
+      "word": "object",
+      "key": "object",
+      "sentence": "s10",
+      "start": 49.78,
+      "end": 50.08,
+      "heard": "object"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s10",
+      "start": 50.08,
+      "end": 50.32,
+      "heard": "to"
+    },
+    {
+      "word": "Denmark",
+      "key": "denmark",
+      "sentence": "s10",
+      "start": 50.32,
+      "end": 50.74,
+      "heard": "Denmark"
+    },
+    {
+      "word": "extending",
+      "key": "extending",
+      "sentence": "s10",
+      "start": 50.74,
+      "end": 51.5,
+      "heard": "extending"
+    },
+    {
+      "word": "its",
+      "key": "its",
+      "sentence": "s10",
+      "start": 51.5,
+      "end": 51.74,
+      "heard": "its"
+    },
+    {
+      "word": "interests",
+      "key": "interests",
+      "sentence": "s10",
+      "start": 51.74,
+      "end": 52.14,
+      "heard": "interests"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s10",
+      "start": 52.14,
+      "end": 52.36,
+      "heard": "to"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s10",
+      "start": 52.36,
+      "end": 52.52,
+      "heard": "the"
+    },
+    {
+      "word": "whole",
+      "key": "whole",
+      "sentence": "s10",
+      "start": 52.52,
+      "end": 52.66,
+      "heard": "whole"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s10",
+      "start": 52.66,
+      "end": 52.88,
+      "heard": "of"
+    },
+    {
+      "word": "Greenland.",
+      "key": "greenland",
+      "sentence": "s10",
+      "start": 52.88,
+      "end": 53.22,
+      "heard": "Greenland."
+    },
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s11",
+      "start": 53.22,
+      "end": 53.88,
+      "heard": "In"
+    },
+    {
+      "word": "1933,",
+      "key": "1933",
+      "sentence": "s11",
+      "start": 53.88,
+      "end": 54.72,
+      "heard": "1933,"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s11",
+      "start": 55.3,
+      "end": 55.38,
+      "heard": "an"
+    },
+    {
+      "word": "international",
+      "key": "international",
+      "sentence": "s11",
+      "start": 55.38,
+      "end": 55.96,
+      "heard": "international"
+    },
+    {
+      "word": "court",
+      "key": "court",
+      "sentence": "s11",
+      "start": 55.96,
+      "end": 56.32,
+      "heard": "court"
+    },
+    {
+      "word": "ruled",
+      "key": "ruled",
+      "sentence": "s11",
+      "start": 56.32,
+      "end": 56.66,
+      "heard": "ruled"
+    },
+    {
+      "word": "that",
+      "key": "that",
+      "sentence": "s11",
+      "start": 56.66,
+      "end": 56.82,
+      "heard": "that"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s11",
+      "start": 56.82,
+      "end": 56.94,
+      "heard": "the"
+    },
+    {
+      "word": "whole",
+      "key": "whole",
+      "sentence": "s11",
+      "start": 56.94,
+      "end": 57.14,
+      "heard": "whole"
+    },
+    {
+      "word": "island",
+      "key": "island",
+      "sentence": "s11",
+      "start": 57.14,
+      "end": 57.52,
+      "heard": "island"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s11",
+      "start": 57.52,
+      "end": 57.76,
+      "heard": "was"
+    },
+    {
+      "word": "Danish.",
+      "key": "danish",
+      "sentence": "s11",
+      "start": 57.76,
+      "end": 58.16,
+      "heard": "Danish."
+    },
+    {
+      "word": "Three",
+      "key": "three",
+      "sentence": "s12",
+      "start": 58.78,
+      "end": 58.92,
+      "heard": "Three"
+    },
+    {
+      "word": "tropical",
+      "key": "tropical",
+      "sentence": "s12",
+      "start": 58.92,
+      "end": 59.34,
+      "heard": "tropical"
+    },
+    {
+      "word": "islands,",
+      "key": "islands",
+      "sentence": "s12",
+      "start": 59.34,
+      "end": 59.88,
+      "heard": "islands"
+    },
+    {
+      "word": "sold",
+      "key": "sold",
+      "sentence": "s12",
+      "start": 59.88,
+      "end": 60.3,
+      "heard": "sold"
+    },
+    {
+      "word": "for",
+      "key": "for",
+      "sentence": "s12",
+      "start": 60.3,
+      "end": 60.52,
+      "heard": "for"
+    },
+    {
+      "word": "gold.",
+      "key": "gold",
+      "sentence": "s12",
+      "start": 60.52,
+      "end": 60.86,
+      "heard": "gold,"
+    },
+    {
+      "word": "And",
+      "key": "and",
+      "sentence": "s12",
+      "start": 61.26,
+      "end": 61.48,
+      "heard": "and"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s12",
+      "start": 61.48,
+      "end": 61.58,
+      "heard": "in"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s12",
+      "start": 61.58,
+      "end": 61.72,
+      "heard": "the"
+    },
+    {
+      "word": "fine",
+      "key": "fine",
+      "sentence": "s12",
+      "start": 61.72,
+      "end": 61.94,
+      "heard": "fine"
+    },
+    {
+      "word": "print,",
+      "key": "print",
+      "sentence": "s12",
+      "start": 61.94,
+      "end": 62.28,
+      "heard": "print,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s12",
+      "start": 62.54,
+      "end": 62.6,
+      "heard": "the"
+    },
+    {
+      "word": "biggest",
+      "key": "biggest",
+      "sentence": "s12",
+      "start": 62.6,
+      "end": 62.88,
+      "heard": "biggest"
+    },
+    {
+      "word": "island",
+      "key": "island",
+      "sentence": "s12",
+      "start": 62.88,
+      "end": 63.32,
+      "heard": "island"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s12",
+      "start": 63.32,
+      "end": 63.52,
+      "heard": "on"
+    },
+    {
+      "word": "Earth.",
+      "key": "earth",
+      "sentence": "s12",
+      "start": 63.52,
+      "end": 63.7,
+      "heard": "earth."
+    }
+  ]
+}

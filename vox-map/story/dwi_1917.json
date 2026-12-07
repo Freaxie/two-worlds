@@ -1,0 +1,24 @@
+{
+  "title": "The Island Sale That Settled Greenland",
+  "slug": "dwi_1917",
+  "voice": "af_heart",
+  "speed": 1.08,
+  "lexicon": {
+    "Amalie": "əmˈɑliə",
+    "Croix": "kɹˈɔɪ"
+  },
+  "sentences": [
+    {"id": "s1", "beat": 1, "pause_after": 0.38, "text": "In 1917, the United States paid twenty-five million dollars in gold for three small islands."},
+    {"id": "s2", "beat": 1, "pause_after": 0.36, "text": "They were the Danish West Indies: Saint Thomas, Saint John and Saint Croix."},
+    {"id": "s3", "beat": 2, "pause_after": 0.40, "text": "They belonged to Denmark, seven and a half thousand kilometres away."},
+    {"id": "s4", "beat": 3, "pause_after": 0.34, "text": "America had tried to buy them before."},
+    {"id": "s5", "beat": 3, "pause_after": 0.40, "text": "In 1902, Denmark's upper house split thirty-two to thirty-two, and the sale collapsed."},
+    {"id": "s6", "beat": 3, "pause_after": 0.44, "text": "Then came the First World War, and a fear that Germany might take the islands for its navy."},
+    {"id": "s7", "beat": 4, "pause_after": 0.40, "text": "On the fourth of August 1916, the two countries signed a treaty in New York."},
+    {"id": "s8", "beat": 5, "pause_after": 0.42, "text": "That December, Danish voters approved the sale, sixty-four percent to thirty-six."},
+    {"id": "s9", "beat": 6, "pause_after": 0.40, "text": "On the thirty-first of March 1917, the islands changed hands. Six days later, America entered the war."},
+    {"id": "s10", "beat": 7, "pause_after": 0.40, "text": "But the deal had a footnote: the same day the treaty was signed, America declared it would not object to Denmark extending its interests to the whole of Greenland."},
+    {"id": "s11", "beat": 8, "pause_after": 0.40, "text": "In 1933, an international court ruled that the whole island was Danish."},
+    {"id": "s12", "beat": 8, "pause_after": 0.0, "text": "Three tropical islands, sold for gold. And in the fine print, the biggest island on Earth."}
+  ]
+}

@@ -280,7 +280,9 @@ def mix(scene, narration_wav, offset, out_path):
     vpeak = np.max(np.abs(voice))
     moves = scene.camera.moves()
     fr = lambda f: f / geo.FPS
-    if len(moves) >= 6:      # six-move stories: home, other side, event, aftermath, voyage, close-up, payoff
+    if getattr(scene, "music_cuts", None):
+        cuts = scene.music_cuts(moves, fr)
+    elif len(moves) >= 6:      # six-move stories: home, other side, event, aftermath, voyage, close-up, payoff
         cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 15.0,
                 "b6": fr(moves[2][0]), "b7": fr(moves[3][0]), "b8": fr(moves[5][0])}
     else:
