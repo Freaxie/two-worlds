@@ -306,12 +306,13 @@ def mix(scene, narration_wav, offset, out_path):
         cuts = {"b2": fr(moves[0][0]), "b4": fr(moves[1][0]), "b5": fr(moves[1][1]) + 4.3,
                 "b6": fr(moves[2][0]), "b7": fr(moves[2][1]) + 1.7, "b8": fr(moves[3][0])}
     style = getattr(scene, "music_style", "drone")
-    mus = score_lament(length, cuts) if style == "lament" else score(length, cuts)
+    mus = (score_lament(length, cuts) if style == "lament" else
+           score_folk(length, cuts) if style == "folk" else score(length, cuts))
     mus = norm(mus, 1.0)
     # "faint but present": lament bed sits ~10 dB under the voice and ducks only ~3 dB
-    duck = 1 - (0.3 if style == "lament" else 0.45) * voice_envelope(voice)
+    duck = 1 - (0.3 if style in ("lament", "folk") else 0.45) * voice_envelope(voice)
     vr = np.sqrt(np.mean(voice[voice != 0] ** 2))
-    mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** ((-10 if style == "lament" else -13) / 20)
+    mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** ((-10 if style in ("lament", "folk") else -13) / 20)
     mus *= duck[:, None]
     sfx = render_sfx(scene.events(), length, vpeak)
     sfx *= 0.32 * vpeak / (np.max(np.abs(sfx)) + 1e-9)     # SFX bus peaks at 0.32x the voice peak
@@ -455,6 +456,101 @@ def score_lament(length, cuts):
     out = reverb(out, secs=2.8, mix=0.32)
     fi = np.minimum(1, t / 1.5)
     fo = np.minimum(1, (T - t) / 1.8)
+    return out * (fi * fo)[:, None]
+
+
+# ------------------------------------------------------------------ score 3: light frontier folk
+def ks_pluck(f, dur, damp=0.994, bright=0.6):
+    """Vectorised-ish Karplus-Strong pluck (banjo/guitar), via scipy lfilter on a comb."""
+    from scipy.signal import lfilter
+    n = int(dur * SR)
+    N = max(2, int(SR / f))
+    exc = np.zeros(n)
+    burst = RNG.uniform(-1, 1, N)
+    burst = lp(burst, 2500 + 4000 * bright) if N > 8 else burst
+    exc[:N] = burst
+    a = np.zeros(N + 2)
+    a[0] = 1.0
+    a[N] = -damp * 0.5
+    a[N + 1] = -damp * 0.5
+    y = lfilter([1.0], a, exc)
+    return y * np.clip((dur - np.arange(n) / SR) / 0.05, 0, 1)
+
+
+def fiddle_note(f, dur, vel=0.4):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    vib = 1 + 0.005 * np.sin(2 * math.pi * 5.6 * t) * np.clip((t - 0.15) / 0.2, 0, 1)
+    ph = 2 * math.pi * np.cumsum(f * vib) / SR
+    x = sum(np.sin(h * ph) / h ** 1.25 for h in range(1, 10))
+    x = bp(x, 250, 4200) + bp(noise(n), 2000, 7000) * 0.02
+    return x * _adsr(n, 0.07, 0.12) * vel
+
+
+def score_folk(length, cuts):
+    """G-major frontier folk at 96 bpm: banjo rolls, upright-bass roots, soft pad, a fiddle tune,
+    light brush-snare; mock-solemn minor turn for the 'war', back to major for statehood."""
+    T = length / SR
+    out = np.zeros((length, 2))
+    beat = 60 / 96.0
+    bar = beat * 4
+    major = [[43, 47, 50], [48, 52, 55], [50, 54, 57], [43, 47, 50]]      # G C D G
+    minor = [[45, 48, 52], [41, 45, 48], [43, 47, 50], [40, 44, 47]]      # Am F G E
+    t = np.arange(length) / SR
+    k = 0
+    tt = 0.0
+    while tt < T:
+        notes = (minor if cuts["b4"] <= tt < cuts["b6"] else major)[k % 4]
+        i0, i1 = int(tt * SR), min(length, int((tt + bar + 0.4) * SR))
+        seg = strings_pad([midi(m + 12) for m in notes], i1 - i0)
+        env = _adsr(i1 - i0, 0.4, 0.5)
+        out[i0:i1, 0] += seg * env * 0.22
+        out[i0:i1, 1] += np.roll(seg, 120) * env * 0.22
+        # bass: root on 1, fifth on 3
+        for j, m in ((0, notes[0] - 12), (2, notes[0] - 5)):
+            p = ks_pluck(midi(m), beat * 1.6, 0.996, 0.2) * 0.6
+            a = int((tt + j * beat) * SR)
+            b = min(length, a + len(p))
+            if b > a:
+                out[a:b] += (p[:b - a])[:, None]
+        # banjo forward roll (eighths) after the intro
+        if tt >= cuts["b2"] - 0.1:
+            roll = [notes[0] + 24, notes[1] + 24, notes[2] + 24, notes[0] + 36]
+            for j in range(8):
+                m = roll[(j * 3) % 4]
+                p = ks_pluck(midi(m), beat * 0.9, 0.99, 0.9) * (0.32 if j % 2 == 0 else 0.22)
+                a = int((tt + j * beat / 2) * SR)
+                b = min(length, a + len(p))
+                if b > a:
+                    pan = 0.35
+                    out[a:b, 0] += p[:b - a] * (1 - pan)
+                    out[a:b, 1] += p[:b - a] * (1 + pan)
+        # brush snare on 2 and 4
+        if tt >= cuts["b2"] - 0.1:
+            for j in (1, 3):
+                n = int(0.18 * SR)
+                hit = bp(noise(n), 1500, 7000) * env_exp(n, 0.05) * 0.18
+                a = int((tt + j * beat) * SR)
+                b = min(length, a + n)
+                out[a:b] += (hit[:b - a])[:, None]
+        tt += bar
+        k += 1
+    # fiddle tune in two places (intro and statehood/payoff)
+    tune = [(67, 1), (71, 1), (74, 1), (71, 0.5), (74, 0.5), (76, 2), (74, 1), (71, 1), (72, 1), (71, 0.5),
+            (69, 0.5), (67, 3)]
+    for start in (bar * 0.0 + 0.6, cuts["b8"]):
+        tt = start
+        for m, d in tune:
+            if tt + d * beat < T - 0.4:
+                w = fiddle_note(midi(m), d * beat * 0.97, 0.36)
+                a = int(tt * SR)
+                b = min(length, a + len(w))
+                out[a:b, 0] += w[:b - a] * 1.05
+                out[a:b, 1] += w[:b - a] * 0.9
+            tt += d * beat
+    out = reverb(out, secs=1.6, mix=0.22)
+    fi = np.minimum(1, t / 0.8)
+    fo = np.minimum(1, (T - t) / 1.6)
     return out * (fi * fo)[:, None]
 
 if __name__ == "__main__":

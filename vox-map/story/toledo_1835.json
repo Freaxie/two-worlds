@@ -1,0 +1,25 @@
+{
+  "title": "The War Michigan Lost and Won",
+  "slug": "toledo_1835",
+  "voice": "af_heart",
+  "speed": 1.06,
+  "lexicon": {
+    "Maumee": "mɔmˈi",
+    "Frostbitten": "fɹˈɔstbˌɪtᵊn"
+  },
+  "sentences": [
+    {"id": "s1", "beat": 1, "pause_after": 0.40, "text": "In 1835, the state of Ohio and the Territory of Michigan went to war over a strip of land."},
+    {"id": "s2", "beat": 1, "pause_after": 0.42, "text": "It was five to eight miles wide, it held the port of Toledo, and it covered four hundred and sixty-eight square miles."},
+    {"id": "s3", "beat": 2, "pause_after": 0.40, "text": "Two surveys had drawn two different borders. One put Toledo in Ohio. The other put it in Michigan."},
+    {"id": "s4", "beat": 3, "pause_after": 0.36, "text": "Both sides passed laws making it a crime to obey the other."},
+    {"id": "s5", "beat": 3, "pause_after": 0.42, "text": "Ohio created a new county. Michigan's young governor, nicknamed the Boy Governor, sent in the militia."},
+    {"id": "s6", "beat": 4, "pause_after": 0.40, "text": "On the twenty-sixth of April 1835, at Phillips Corners, Michigan militiamen fired warning shots at an Ohio survey party, and arrested nine of them."},
+    {"id": "s7", "beat": 5, "pause_after": 0.44, "text": "That July came the war's only injury: a Michigan deputy sheriff, stabbed with a penknife in Toledo."},
+    {"id": "s8", "beat": 6, "pause_after": 0.36, "text": "President Andrew Jackson removed the Boy Governor from office."},
+    {"id": "s9", "beat": 6, "pause_after": 0.40, "text": "And in June 1836, Congress made Michigan an offer: give up Toledo, and take the western Upper Peninsula instead."},
+    {"id": "s10", "beat": 7, "pause_after": 0.40, "text": "Michigan said no. Then, at a second convention that December, nicknamed the Frostbitten Convention, it said yes."},
+    {"id": "s11", "beat": 7, "pause_after": 0.46, "text": "Ohio kept Toledo, and on the twenty-sixth of January 1837, Michigan became a state."},
+    {"id": "s12", "beat": 8, "pause_after": 0.40, "text": "But under the Upper Peninsula lay one of America's great copper fields, and its copper rush began before California's gold rush."},
+    {"id": "s13", "beat": 8, "pause_after": 0.0, "text": "Michigan lost a war, and won a peninsula."}
+  ]
+}

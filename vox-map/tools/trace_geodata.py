@@ -17,7 +17,7 @@ MIN_AREA = float(sys.argv[5]) if len(sys.argv) > 5 else 0.02
 RIVERS = set() if len(sys.argv) > 3 else {"Volga", "Kama", "Oka", "Don", "Donets", "Ural", "Ile", "Syr  Darya", "Amu  Darya",
           "Ertis", "Irtysh", "Dnipro", "Dnepre", "Kuban", "Daugava", "Dniester", "Neva",
           "Ob", "Tobol", "Esil", "Khopr", "Sura", "Belaya"}
-LAKES = {"Lake Superior", "Lake Michigan", "Lake Huron", "Lake Erie", "Lake Ontario", "Lake Winnipeg", "Great Slave Lake", "Great Bear Lake", "Lake Victoria", "Lake Baikal", "Lake Tanganyika", "Lake Ladoga", "Lake Onega", "Lake Balkhash", "Issyk-Kul", "Lake Zaysan", "Alakol"}
+LAKES = {"Lake Saint Clair", "Lake St. Clair", "Lake Winnebago", "Lake Nipigon", "Lake Simcoe", "Lake Superior", "Lake Michigan", "Lake Huron", "Lake Erie", "Lake Ontario", "Lake Winnipeg", "Great Slave Lake", "Great Bear Lake", "Lake Victoria", "Lake Baikal", "Lake Tanganyika", "Lake Ladoga", "Lake Onega", "Lake Balkhash", "Issyk-Kul", "Lake Zaysan", "Alakol"}
 
 
 def rings(geom):

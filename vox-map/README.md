@@ -100,3 +100,4 @@ Easing is smoothstep, zoom is interpolated logarithmically, and moves are steppe
 | The Fleet That Attacked Britain by Mistake (Dogger Bank, 1904) | 61.5 s | `deliverables/dogger_1904/` | World-scale map, naval cut-outs, searchlight beams |
 | The Island Sale That Settled Greenland (Danish West Indies, 1917) | 65.5 s | `deliverables/dwi_1917/` | Newspaper clipping, stamp, ballot, taped documents, engraved inset map |
 | The Colony That Cost Scotland Its Independence (Darien, 1698–1707) | 78.1 s | `deliverables/darien_1698/` | Inset of Caledonia Bay, second paint sweep for Great Britain, "lament" score (pipe drone, string pad, piano, tin whistle) about 10 dB under the voice, mix limited to −16.5 LUFS |
+| The War Michigan Lost and Won (Toledo War, 1835–37) | 82.0 s | `deliverables/toledo_1835/` | Regional Great Lakes map (400 px/deg), Harris/Fulton survey lines, state lines, Upper Peninsula paint sweep, "folk" score (banjo, fiddle, upright bass, brush snare) |

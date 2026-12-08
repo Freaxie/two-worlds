@@ -1,0 +1,1734 @@
+{
+  "wer_vs_script": 0.032407407407407406,
+  "heard": "In 1835, the state of Ohio and the territory of Michigan went to war over a strip of land. It was five to eight miles wide. It held the port of Toledo, and it covered 468 square miles. Two surveys had drawn two different borders. One put Toledo in Ohio. The other put it in Michigan. Both sides passed laws making it a crime to obey the other. Ohio created a new county. Michigan's young governor, nicknamed the boy governor, sent in the militia. On the 26th of April 1835, at Phillips Corners, Michigan militiamen fired warning shots at an Ohio survey party and arrested nine of them. That July came the war's only injury, a Michigan deputy sheriff stabbed with a penknife in Toledo. President Andrew Jackson removed the boy governor from office. And in June 1836, Congress made Michigan an offer, war, give up Toledo, and take the western upper peninsula instead. Michigan said no. Then, at a second convention that December, nicknamed the Frostbitten Convention, it said yes. Ohio kept Toledo, and on the 26th of January 1837, Michigan became a state. But under the upper peninsula lay one of America's great copper fields, and its copper rush began before California's gold rush. Michigan lost a war and won a peninsula.",
+  "words": [
+    {
+      "word": "In",
+      "key": "in",
+      "sentence": "s1",
+      "start": 0.0,
+      "end": 0.16,
+      "heard": "In"
+    },
+    {
+      "word": "1835,",
+      "key": "1835",
+      "sentence": "s1",
+      "start": 0.16,
+      "end": 1.08,
+      "heard": "1835,"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s1",
+      "start": 1.5,
+      "end": 1.72,
+      "heard": "the"
+    },
+    {
+      "word": "state",
+      "key": "state",
+      "sentence": "s1",
+      "start": 1.72,
+      "end": 1.94,
+      "heard": "state"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s1",
+      "start": 1.94,
+      "end": 2.08,
+      "heard": "of"
+    },
+    {
+      "word": "Ohio",
+      "key": "ohio",
+      "sentence": "s1",
+      "start": 2.08,
+      "end": 2.42,
+      "heard": "Ohio"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s1",
+      "start": 2.42,
+      "end": 2.68,
+      "heard": "and"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s1",
+      "start": 2.68,
+      "end": 2.84,
+      "heard": "the"
+    },
+    {
+      "word": "Territory",
+      "key": "territory",
+      "sentence": "s1",
+      "start": 2.84,
+      "end": 3.2,
+      "heard": "territory"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s1",
+      "start": 3.2,
+      "end": 3.44,
+      "heard": "of"
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s1",
+      "start": 3.44,
+      "end": 3.84,
+      "heard": "Michigan"
+    },
+    {
+      "word": "went",
+      "key": "went",
+      "sentence": "s1",
+      "start": 3.84,
+      "end": 4.16,
+      "heard": "went"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s1",
+      "start": 4.16,
+      "end": 4.34,
+      "heard": "to"
+    },
+    {
+      "word": "war",
+      "key": "war",
+      "sentence": "s1",
+      "start": 4.34,
+      "end": 4.56,
+      "heard": "war"
+    },
+    {
+      "word": "over",
+      "key": "over",
+      "sentence": "s1",
+      "start": 4.56,
+      "end": 4.82,
+      "heard": "over"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s1",
+      "start": 4.82,
+      "end": 4.98,
+      "heard": "a"
+    },
+    {
+      "word": "strip",
+      "key": "strip",
+      "sentence": "s1",
+      "start": 4.98,
+      "end": 5.1,
+      "heard": "strip"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s1",
+      "start": 5.1,
+      "end": 5.32,
+      "heard": "of"
+    },
+    {
+      "word": "land.",
+      "key": "land",
+      "sentence": "s1",
+      "start": 5.32,
+      "end": 5.6,
+      "heard": "land."
+    },
+    {
+      "word": "It",
+      "key": "it",
+      "sentence": "s2",
+      "start": 6.1,
+      "end": 6.18,
+      "heard": "It"
+    },
+    {
+      "word": "was",
+      "key": "was",
+      "sentence": "s2",
+      "start": 6.18,
+      "end": 6.36,
+      "heard": "was"
+    },
+    {
+      "word": "five",
+      "key": "five",
+      "sentence": "s2",
+      "start": 6.36,
+      "end": 6.64,
+      "heard": "five"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s2",
+      "start": 6.64,
+      "end": 6.86,
+      "heard": "to"
+    },
+    {
+      "word": "eight",
+      "key": "eight",
+      "sentence": "s2",
+      "start": 6.86,
+      "end": 7.1,
+      "heard": "eight"
+    },
+    {
+      "word": "miles",
+      "key": "miles",
+      "sentence": "s2",
+      "start": 7.1,
+      "end": 7.4,
+      "heard": "miles"
+    },
+    {
+      "word": "wide,",
+      "key": "wide",
+      "sentence": "s2",
+      "start": 7.4,
+      "end": 7.82,
+      "heard": "wide."
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s2",
+      "start": 8.22,
+      "end": 8.3,
+      "heard": "It"
+    },
+    {
+      "word": "held",
+      "key": "held",
+      "sentence": "s2",
+      "start": 8.3,
+      "end": 8.5,
+      "heard": "held"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s2",
+      "start": 8.5,
+      "end": 8.66,
+      "heard": "the"
+    },
+    {
+      "word": "port",
+      "key": "port",
+      "sentence": "s2",
+      "start": 8.66,
+      "end": 8.8,
+      "heard": "port"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s2",
+      "start": 8.8,
+      "end": 8.98,
+      "heard": "of"
+    },
+    {
+      "word": "Toledo,",
+      "key": "toledo",
+      "sentence": "s2",
+      "start": 8.98,
+      "end": 9.3,
+      "heard": "Toledo,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s2",
+      "start": 9.78,
+      "end": 9.86,
+      "heard": "and"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s2",
+      "start": 9.86,
+      "end": 10.02,
+      "heard": "it"
+    },
+    {
+      "word": "covered",
+      "key": "covered",
+      "sentence": "s2",
+      "start": 10.02,
+      "end": 10.24,
+      "heard": "covered"
+    },
+    {
+      "word": "four",
+      "key": "four",
+      "sentence": "s2",
+      "start": 10.24,
+      "end": 11.62,
+      "heard": "468"
+    },
+    {
+      "word": "hundred",
+      "key": "hundred",
+      "sentence": "s2",
+      "start": 10.24,
+      "end": 11.62,
+      "heard": "468"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s2",
+      "start": 10.24,
+      "end": 11.62,
+      "heard": "468"
+    },
+    {
+      "word": "sixty-eight",
+      "key": "sixtyeight",
+      "sentence": "s2",
+      "start": 10.24,
+      "end": 11.62,
+      "heard": "468"
+    },
+    {
+      "word": "square",
+      "key": "square",
+      "sentence": "s2",
+      "start": 11.62,
+      "end": 11.98,
+      "heard": "square"
+    },
+    {
+      "word": "miles.",
+      "key": "miles",
+      "sentence": "s2",
+      "start": 11.98,
+      "end": 12.4,
+      "heard": "miles."
+    },
+    {
+      "word": "Two",
+      "key": "two",
+      "sentence": "s3",
+      "start": 12.98,
+      "end": 13.16,
+      "heard": "Two"
+    },
+    {
+      "word": "surveys",
+      "key": "surveys",
+      "sentence": "s3",
+      "start": 13.16,
+      "end": 13.64,
+      "heard": "surveys"
+    },
+    {
+      "word": "had",
+      "key": "had",
+      "sentence": "s3",
+      "start": 13.64,
+      "end": 13.82,
+      "heard": "had"
+    },
+    {
+      "word": "drawn",
+      "key": "drawn",
+      "sentence": "s3",
+      "start": 13.82,
+      "end": 14.02,
+      "heard": "drawn"
+    },
+    {
+      "word": "two",
+      "key": "two",
+      "sentence": "s3",
+      "start": 14.02,
+      "end": 14.32,
+      "heard": "two"
+    },
+    {
+      "word": "different",
+      "key": "different",
+      "sentence": "s3",
+      "start": 14.32,
+      "end": 14.62,
+      "heard": "different"
+    },
+    {
+      "word": "borders.",
+      "key": "borders",
+      "sentence": "s3",
+      "start": 14.62,
+      "end": 15.0,
+      "heard": "borders."
+    },
+    {
+      "word": "One",
+      "key": "one",
+      "sentence": "s3",
+      "start": 15.54,
+      "end": 15.74,
+      "heard": "One"
+    },
+    {
+      "word": "put",
+      "key": "put",
+      "sentence": "s3",
+      "start": 15.74,
+      "end": 15.94,
+      "heard": "put"
+    },
+    {
+      "word": "Toledo",
+      "key": "toledo",
+      "sentence": "s3",
+      "start": 15.94,
+      "end": 16.38,
+      "heard": "Toledo"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s3",
+      "start": 16.38,
+      "end": 16.62,
+      "heard": "in"
+    },
+    {
+      "word": "Ohio.",
+      "key": "ohio",
+      "sentence": "s3",
+      "start": 16.62,
+      "end": 17.02,
+      "heard": "Ohio."
+    },
+    {
+      "word": "The",
+      "key": "the",
+      "sentence": "s3",
+      "start": 17.34,
+      "end": 17.56,
+      "heard": "The"
+    },
+    {
+      "word": "other",
+      "key": "other",
+      "sentence": "s3",
+      "start": 17.56,
+      "end": 17.8,
+      "heard": "other"
+    },
+    {
+      "word": "put",
+      "key": "put",
+      "sentence": "s3",
+      "start": 17.8,
+      "end": 17.98,
+      "heard": "put"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s3",
+      "start": 17.98,
+      "end": 18.08,
+      "heard": "it"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s3",
+      "start": 18.08,
+      "end": 18.22,
+      "heard": "in"
+    },
+    {
+      "word": "Michigan.",
+      "key": "michigan",
+      "sentence": "s3",
+      "start": 18.22,
+      "end": 18.56,
+      "heard": "Michigan."
+    },
+    {
+      "word": "Both",
+      "key": "both",
+      "sentence": "s4",
+      "start": 19.08,
+      "end": 19.28,
+      "heard": "Both"
+    },
+    {
+      "word": "sides",
+      "key": "sides",
+      "sentence": "s4",
+      "start": 19.28,
+      "end": 19.62,
+      "heard": "sides"
+    },
+    {
+      "word": "passed",
+      "key": "passed",
+      "sentence": "s4",
+      "start": 19.62,
+      "end": 19.94,
+      "heard": "passed"
+    },
+    {
+      "word": "laws",
+      "key": "laws",
+      "sentence": "s4",
+      "start": 19.94,
+      "end": 20.28,
+      "heard": "laws"
+    },
+    {
+      "word": "making",
+      "key": "making",
+      "sentence": "s4",
+      "start": 20.28,
+      "end": 20.58,
+      "heard": "making"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s4",
+      "start": 20.58,
+      "end": 20.72,
+      "heard": "it"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s4",
+      "start": 20.72,
+      "end": 20.9,
+      "heard": "a"
+    },
+    {
+      "word": "crime",
+      "key": "crime",
+      "sentence": "s4",
+      "start": 20.9,
+      "end": 21.04,
+      "heard": "crime"
+    },
+    {
+      "word": "to",
+      "key": "to",
+      "sentence": "s4",
+      "start": 21.04,
+      "end": 21.26,
+      "heard": "to"
+    },
+    {
+      "word": "obey",
+      "key": "obey",
+      "sentence": "s4",
+      "start": 21.26,
+      "end": 21.5,
+      "heard": "obey"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s4",
+      "start": 21.5,
+      "end": 21.68,
+      "heard": "the"
+    },
+    {
+      "word": "other.",
+      "key": "other",
+      "sentence": "s4",
+      "start": 21.68,
+      "end": 21.92,
+      "heard": "other."
+    },
+    {
+      "word": "Ohio",
+      "key": "ohio",
+      "sentence": "s5",
+      "start": 22.42,
+      "end": 22.76,
+      "heard": "Ohio"
+    },
+    {
+      "word": "created",
+      "key": "created",
+      "sentence": "s5",
+      "start": 22.76,
+      "end": 23.26,
+      "heard": "created"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s5",
+      "start": 23.26,
+      "end": 23.4,
+      "heard": "a"
+    },
+    {
+      "word": "new",
+      "key": "new",
+      "sentence": "s5",
+      "start": 23.4,
+      "end": 23.56,
+      "heard": "new"
+    },
+    {
+      "word": "county.",
+      "key": "county",
+      "sentence": "s5",
+      "start": 23.56,
+      "end": 23.94,
+      "heard": "county."
+    },
+    {
+      "word": "Michigan's",
+      "key": "michigans",
+      "sentence": "s5",
+      "start": 24.58,
+      "end": 25.06,
+      "heard": "Michigan's"
+    },
+    {
+      "word": "young",
+      "key": "young",
+      "sentence": "s5",
+      "start": 25.06,
+      "end": 25.26,
+      "heard": "young"
+    },
+    {
+      "word": "governor,",
+      "key": "governor",
+      "sentence": "s5",
+      "start": 25.26,
+      "end": 25.66,
+      "heard": "governor,"
+    },
+    {
+      "word": "nicknamed",
+      "key": "nicknamed",
+      "sentence": "s5",
+      "start": 26.02,
+      "end": 26.3,
+      "heard": "nicknamed"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s5",
+      "start": 26.3,
+      "end": 26.58,
+      "heard": "the"
+    },
+    {
+      "word": "Boy",
+      "key": "boy",
+      "sentence": "s5",
+      "start": 26.58,
+      "end": 26.74,
+      "heard": "boy"
+    },
+    {
+      "word": "Governor,",
+      "key": "governor",
+      "sentence": "s5",
+      "start": 26.74,
+      "end": 27.12,
+      "heard": "governor,"
+    },
+    {
+      "word": "sent",
+      "key": "sent",
+      "sentence": "s5",
+      "start": 27.12,
+      "end": 27.6,
+      "heard": "sent"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s5",
+      "start": 27.6,
+      "end": 27.8,
+      "heard": "in"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s5",
+      "start": 27.8,
+      "end": 27.9,
+      "heard": "the"
+    },
+    {
+      "word": "militia.",
+      "key": "militia",
+      "sentence": "s5",
+      "start": 27.9,
+      "end": 28.2,
+      "heard": "militia."
+    },
+    {
+      "word": "On",
+      "key": "on",
+      "sentence": "s6",
+      "start": 28.8,
+      "end": 28.88,
+      "heard": "On"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s6",
+      "start": 28.88,
+      "end": 28.98,
+      "heard": "the"
+    },
+    {
+      "word": "twenty-sixth",
+      "key": "twentysixth",
+      "sentence": "s6",
+      "start": 28.98,
+      "end": 29.62,
+      "heard": "26th"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s6",
+      "start": 29.62,
+      "end": 29.72,
+      "heard": "of"
+    },
+    {
+      "word": "April",
+      "key": "april",
+      "sentence": "s6",
+      "start": 29.72,
+      "end": 30.02,
+      "heard": "April"
+    },
+    {
+      "word": "1835,",
+      "key": "1835",
+      "sentence": "s6",
+      "start": 30.02,
+      "end": 31.02,
+      "heard": "1835,"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s6",
+      "start": 31.4,
+      "end": 31.68,
+      "heard": "at"
+    },
+    {
+      "word": "Phillips",
+      "key": "phillips",
+      "sentence": "s6",
+      "start": 31.68,
+      "end": 32.0,
+      "heard": "Phillips"
+    },
+    {
+      "word": "Corners,",
+      "key": "corners",
+      "sentence": "s6",
+      "start": 32.0,
+      "end": 32.54,
+      "heard": "Corners,"
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s6",
+      "start": 33.04,
+      "end": 33.38,
+      "heard": "Michigan"
+    },
+    {
+      "word": "militiamen",
+      "key": "militiamen",
+      "sentence": "s6",
+      "start": 33.38,
+      "end": 34.04,
+      "heard": "militiamen"
+    },
+    {
+      "word": "fired",
+      "key": "fired",
+      "sentence": "s6",
+      "start": 34.04,
+      "end": 34.44,
+      "heard": "fired"
+    },
+    {
+      "word": "warning",
+      "key": "warning",
+      "sentence": "s6",
+      "start": 34.44,
+      "end": 34.78,
+      "heard": "warning"
+    },
+    {
+      "word": "shots",
+      "key": "shots",
+      "sentence": "s6",
+      "start": 34.78,
+      "end": 35.16,
+      "heard": "shots"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s6",
+      "start": 35.16,
+      "end": 35.38,
+      "heard": "at"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s6",
+      "start": 35.38,
+      "end": 35.52,
+      "heard": "an"
+    },
+    {
+      "word": "Ohio",
+      "key": "ohio",
+      "sentence": "s6",
+      "start": 35.52,
+      "end": 35.82,
+      "heard": "Ohio"
+    },
+    {
+      "word": "survey",
+      "key": "survey",
+      "sentence": "s6",
+      "start": 35.82,
+      "end": 36.22,
+      "heard": "survey"
+    },
+    {
+      "word": "party,",
+      "key": "party",
+      "sentence": "s6",
+      "start": 36.22,
+      "end": 36.66,
+      "heard": "party"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s6",
+      "start": 36.66,
+      "end": 37.16,
+      "heard": "and"
+    },
+    {
+      "word": "arrested",
+      "key": "arrested",
+      "sentence": "s6",
+      "start": 37.16,
+      "end": 37.56,
+      "heard": "arrested"
+    },
+    {
+      "word": "nine",
+      "key": "nine",
+      "sentence": "s6",
+      "start": 37.56,
+      "end": 37.84,
+      "heard": "nine"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s6",
+      "start": 37.84,
+      "end": 38.0,
+      "heard": "of"
+    },
+    {
+      "word": "them.",
+      "key": "them",
+      "sentence": "s6",
+      "start": 38.0,
+      "end": 38.22,
+      "heard": "them."
+    },
+    {
+      "word": "That",
+      "key": "that",
+      "sentence": "s7",
+      "start": 38.6,
+      "end": 38.82,
+      "heard": "That"
+    },
+    {
+      "word": "July",
+      "key": "july",
+      "sentence": "s7",
+      "start": 38.82,
+      "end": 39.12,
+      "heard": "July"
+    },
+    {
+      "word": "came",
+      "key": "came",
+      "sentence": "s7",
+      "start": 39.12,
+      "end": 39.42,
+      "heard": "came"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s7",
+      "start": 39.42,
+      "end": 39.58,
+      "heard": "the"
+    },
+    {
+      "word": "war's",
+      "key": "wars",
+      "sentence": "s7",
+      "start": 39.58,
+      "end": 39.92,
+      "heard": "war's"
+    },
+    {
+      "word": "only",
+      "key": "only",
+      "sentence": "s7",
+      "start": 39.92,
+      "end": 40.16,
+      "heard": "only"
+    },
+    {
+      "word": "injury:",
+      "key": "injury",
+      "sentence": "s7",
+      "start": 40.16,
+      "end": 40.58,
+      "heard": "injury,"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s7",
+      "start": 41.0,
+      "end": 41.26,
+      "heard": "a"
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s7",
+      "start": 41.26,
+      "end": 41.64,
+      "heard": "Michigan"
+    },
+    {
+      "word": "deputy",
+      "key": "deputy",
+      "sentence": "s7",
+      "start": 41.64,
+      "end": 42.04,
+      "heard": "deputy"
+    },
+    {
+      "word": "sheriff,",
+      "key": "sheriff",
+      "sentence": "s7",
+      "start": 42.04,
+      "end": 42.44,
+      "heard": "sheriff"
+    },
+    {
+      "word": "stabbed",
+      "key": "stabbed",
+      "sentence": "s7",
+      "start": 42.44,
+      "end": 43.06,
+      "heard": "stabbed"
+    },
+    {
+      "word": "with",
+      "key": "with",
+      "sentence": "s7",
+      "start": 43.06,
+      "end": 43.24,
+      "heard": "with"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s7",
+      "start": 43.24,
+      "end": 43.44,
+      "heard": "a"
+    },
+    {
+      "word": "penknife",
+      "key": "penknife",
+      "sentence": "s7",
+      "start": 43.44,
+      "end": 43.78,
+      "heard": "penknife"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s7",
+      "start": 43.78,
+      "end": 44.1,
+      "heard": "in"
+    },
+    {
+      "word": "Toledo.",
+      "key": "toledo",
+      "sentence": "s7",
+      "start": 44.1,
+      "end": 44.42,
+      "heard": "Toledo."
+    },
+    {
+      "word": "President",
+      "key": "president",
+      "sentence": "s8",
+      "start": 45.1,
+      "end": 45.42,
+      "heard": "President"
+    },
+    {
+      "word": "Andrew",
+      "key": "andrew",
+      "sentence": "s8",
+      "start": 45.42,
+      "end": 45.78,
+      "heard": "Andrew"
+    },
+    {
+      "word": "Jackson",
+      "key": "jackson",
+      "sentence": "s8",
+      "start": 45.78,
+      "end": 46.24,
+      "heard": "Jackson"
+    },
+    {
+      "word": "removed",
+      "key": "removed",
+      "sentence": "s8",
+      "start": 46.24,
+      "end": 46.98,
+      "heard": "removed"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s8",
+      "start": 46.98,
+      "end": 47.18,
+      "heard": "the"
+    },
+    {
+      "word": "Boy",
+      "key": "boy",
+      "sentence": "s8",
+      "start": 47.18,
+      "end": 47.36,
+      "heard": "boy"
+    },
+    {
+      "word": "Governor",
+      "key": "governor",
+      "sentence": "s8",
+      "start": 47.36,
+      "end": 47.62,
+      "heard": "governor"
+    },
+    {
+      "word": "from",
+      "key": "from",
+      "sentence": "s8",
+      "start": 47.62,
+      "end": 47.94,
+      "heard": "from"
+    },
+    {
+      "word": "office.",
+      "key": "office",
+      "sentence": "s8",
+      "start": 47.94,
+      "end": 48.34,
+      "heard": "office."
+    },
+    {
+      "word": "And",
+      "key": "and",
+      "sentence": "s9",
+      "start": 48.72,
+      "end": 48.92,
+      "heard": "And"
+    },
+    {
+      "word": "in",
+      "key": "in",
+      "sentence": "s9",
+      "start": 48.92,
+      "end": 49.14,
+      "heard": "in"
+    },
+    {
+      "word": "June",
+      "key": "june",
+      "sentence": "s9",
+      "start": 49.14,
+      "end": 49.34,
+      "heard": "June"
+    },
+    {
+      "word": "1836,",
+      "key": "1836",
+      "sentence": "s9",
+      "start": 49.34,
+      "end": 50.34,
+      "heard": "1836,"
+    },
+    {
+      "word": "Congress",
+      "key": "congress",
+      "sentence": "s9",
+      "start": 50.76,
+      "end": 50.98,
+      "heard": "Congress"
+    },
+    {
+      "word": "made",
+      "key": "made",
+      "sentence": "s9",
+      "start": 50.98,
+      "end": 51.3,
+      "heard": "made"
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s9",
+      "start": 51.3,
+      "end": 51.66,
+      "heard": "Michigan"
+    },
+    {
+      "word": "an",
+      "key": "an",
+      "sentence": "s9",
+      "start": 51.66,
+      "end": 51.88,
+      "heard": "an"
+    },
+    {
+      "word": "offer:",
+      "key": "offer",
+      "sentence": "s9",
+      "start": 51.88,
+      "end": 52.16,
+      "heard": "offer,"
+    },
+    {
+      "word": "give",
+      "key": "give",
+      "sentence": "s9",
+      "start": 52.7,
+      "end": 52.8,
+      "heard": "give"
+    },
+    {
+      "word": "up",
+      "key": "up",
+      "sentence": "s9",
+      "start": 52.8,
+      "end": 53.0,
+      "heard": "up"
+    },
+    {
+      "word": "Toledo,",
+      "key": "toledo",
+      "sentence": "s9",
+      "start": 53.0,
+      "end": 53.42,
+      "heard": "Toledo,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s9",
+      "start": 53.8,
+      "end": 53.96,
+      "heard": "and"
+    },
+    {
+      "word": "take",
+      "key": "take",
+      "sentence": "s9",
+      "start": 53.96,
+      "end": 54.12,
+      "heard": "take"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s9",
+      "start": 54.12,
+      "end": 54.34,
+      "heard": "the"
+    },
+    {
+      "word": "western",
+      "key": "western",
+      "sentence": "s9",
+      "start": 54.34,
+      "end": 54.64,
+      "heard": "western"
+    },
+    {
+      "word": "Upper",
+      "key": "upper",
+      "sentence": "s9",
+      "start": 54.64,
+      "end": 54.94,
+      "heard": "upper"
+    },
+    {
+      "word": "Peninsula",
+      "key": "peninsula",
+      "sentence": "s9",
+      "start": 54.94,
+      "end": 55.4,
+      "heard": "peninsula"
+    },
+    {
+      "word": "instead.",
+      "key": "instead",
+      "sentence": "s9",
+      "start": 55.4,
+      "end": 56.02,
+      "heard": "instead."
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s10",
+      "start": 56.56,
+      "end": 56.88,
+      "heard": "Michigan"
+    },
+    {
+      "word": "said",
+      "key": "said",
+      "sentence": "s10",
+      "start": 56.88,
+      "end": 57.12,
+      "heard": "said"
+    },
+    {
+      "word": "no.",
+      "key": "no",
+      "sentence": "s10",
+      "start": 57.12,
+      "end": 57.44,
+      "heard": "no."
+    },
+    {
+      "word": "Then,",
+      "key": "then",
+      "sentence": "s10",
+      "start": 57.88,
+      "end": 58.26,
+      "heard": "Then,"
+    },
+    {
+      "word": "at",
+      "key": "at",
+      "sentence": "s10",
+      "start": 58.48,
+      "end": 58.54,
+      "heard": "at"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s10",
+      "start": 58.54,
+      "end": 58.7,
+      "heard": "a"
+    },
+    {
+      "word": "second",
+      "key": "second",
+      "sentence": "s10",
+      "start": 58.7,
+      "end": 58.96,
+      "heard": "second"
+    },
+    {
+      "word": "convention",
+      "key": "convention",
+      "sentence": "s10",
+      "start": 58.96,
+      "end": 59.48,
+      "heard": "convention"
+    },
+    {
+      "word": "that",
+      "key": "that",
+      "sentence": "s10",
+      "start": 59.48,
+      "end": 59.7,
+      "heard": "that"
+    },
+    {
+      "word": "December,",
+      "key": "december",
+      "sentence": "s10",
+      "start": 59.7,
+      "end": 60.22,
+      "heard": "December,"
+    },
+    {
+      "word": "nicknamed",
+      "key": "nicknamed",
+      "sentence": "s10",
+      "start": 60.6,
+      "end": 60.9,
+      "heard": "nicknamed"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s10",
+      "start": 60.9,
+      "end": 61.16,
+      "heard": "the"
+    },
+    {
+      "word": "Frostbitten",
+      "key": "frostbitten",
+      "sentence": "s10",
+      "start": 61.16,
+      "end": 61.7,
+      "heard": "Frostbitten"
+    },
+    {
+      "word": "Convention,",
+      "key": "convention",
+      "sentence": "s10",
+      "start": 61.7,
+      "end": 62.12,
+      "heard": "Convention,"
+    },
+    {
+      "word": "it",
+      "key": "it",
+      "sentence": "s10",
+      "start": 62.56,
+      "end": 62.68,
+      "heard": "it"
+    },
+    {
+      "word": "said",
+      "key": "said",
+      "sentence": "s10",
+      "start": 62.68,
+      "end": 62.84,
+      "heard": "said"
+    },
+    {
+      "word": "yes.",
+      "key": "yes",
+      "sentence": "s10",
+      "start": 62.84,
+      "end": 63.2,
+      "heard": "yes."
+    },
+    {
+      "word": "Ohio",
+      "key": "ohio",
+      "sentence": "s11",
+      "start": 63.76,
+      "end": 64.1,
+      "heard": "Ohio"
+    },
+    {
+      "word": "kept",
+      "key": "kept",
+      "sentence": "s11",
+      "start": 64.1,
+      "end": 64.44,
+      "heard": "kept"
+    },
+    {
+      "word": "Toledo,",
+      "key": "toledo",
+      "sentence": "s11",
+      "start": 64.44,
+      "end": 64.92,
+      "heard": "Toledo,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s11",
+      "start": 65.24,
+      "end": 65.52,
+      "heard": "and"
+    },
+    {
+      "word": "on",
+      "key": "on",
+      "sentence": "s11",
+      "start": 65.52,
+      "end": 65.64,
+      "heard": "on"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s11",
+      "start": 65.64,
+      "end": 65.74,
+      "heard": "the"
+    },
+    {
+      "word": "twenty-sixth",
+      "key": "twentysixth",
+      "sentence": "s11",
+      "start": 65.74,
+      "end": 66.36,
+      "heard": "26th"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s11",
+      "start": 66.36,
+      "end": 66.46,
+      "heard": "of"
+    },
+    {
+      "word": "January",
+      "key": "january",
+      "sentence": "s11",
+      "start": 66.46,
+      "end": 66.9,
+      "heard": "January"
+    },
+    {
+      "word": "1837,",
+      "key": "1837",
+      "sentence": "s11",
+      "start": 66.9,
+      "end": 67.86,
+      "heard": "1837,"
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s11",
+      "start": 68.42,
+      "end": 68.68,
+      "heard": "Michigan"
+    },
+    {
+      "word": "became",
+      "key": "became",
+      "sentence": "s11",
+      "start": 68.68,
+      "end": 69.04,
+      "heard": "became"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s11",
+      "start": 69.04,
+      "end": 69.28,
+      "heard": "a"
+    },
+    {
+      "word": "state.",
+      "key": "state",
+      "sentence": "s11",
+      "start": 69.28,
+      "end": 69.52,
+      "heard": "state."
+    },
+    {
+      "word": "But",
+      "key": "but",
+      "sentence": "s12",
+      "start": 70.0,
+      "end": 70.2,
+      "heard": "But"
+    },
+    {
+      "word": "under",
+      "key": "under",
+      "sentence": "s12",
+      "start": 70.2,
+      "end": 70.4,
+      "heard": "under"
+    },
+    {
+      "word": "the",
+      "key": "the",
+      "sentence": "s12",
+      "start": 70.4,
+      "end": 70.58,
+      "heard": "the"
+    },
+    {
+      "word": "Upper",
+      "key": "upper",
+      "sentence": "s12",
+      "start": 70.58,
+      "end": 70.82,
+      "heard": "upper"
+    },
+    {
+      "word": "Peninsula",
+      "key": "peninsula",
+      "sentence": "s12",
+      "start": 70.82,
+      "end": 71.3,
+      "heard": "peninsula"
+    },
+    {
+      "word": "lay",
+      "key": "lay",
+      "sentence": "s12",
+      "start": 71.3,
+      "end": 71.86,
+      "heard": "lay"
+    },
+    {
+      "word": "one",
+      "key": "one",
+      "sentence": "s12",
+      "start": 71.86,
+      "end": 72.1,
+      "heard": "one"
+    },
+    {
+      "word": "of",
+      "key": "of",
+      "sentence": "s12",
+      "start": 72.1,
+      "end": 72.24,
+      "heard": "of"
+    },
+    {
+      "word": "America's",
+      "key": "americas",
+      "sentence": "s12",
+      "start": 72.24,
+      "end": 72.82,
+      "heard": "America's"
+    },
+    {
+      "word": "great",
+      "key": "great",
+      "sentence": "s12",
+      "start": 72.82,
+      "end": 73.08,
+      "heard": "great"
+    },
+    {
+      "word": "copper",
+      "key": "copper",
+      "sentence": "s12",
+      "start": 73.08,
+      "end": 73.44,
+      "heard": "copper"
+    },
+    {
+      "word": "fields,",
+      "key": "fields",
+      "sentence": "s12",
+      "start": 73.44,
+      "end": 73.88,
+      "heard": "fields,"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s12",
+      "start": 74.22,
+      "end": 74.44,
+      "heard": "and"
+    },
+    {
+      "word": "its",
+      "key": "its",
+      "sentence": "s12",
+      "start": 74.44,
+      "end": 74.58,
+      "heard": "its"
+    },
+    {
+      "word": "copper",
+      "key": "copper",
+      "sentence": "s12",
+      "start": 74.58,
+      "end": 74.94,
+      "heard": "copper"
+    },
+    {
+      "word": "rush",
+      "key": "rush",
+      "sentence": "s12",
+      "start": 74.94,
+      "end": 75.2,
+      "heard": "rush"
+    },
+    {
+      "word": "began",
+      "key": "began",
+      "sentence": "s12",
+      "start": 75.2,
+      "end": 75.66,
+      "heard": "began"
+    },
+    {
+      "word": "before",
+      "key": "before",
+      "sentence": "s12",
+      "start": 75.66,
+      "end": 76.04,
+      "heard": "before"
+    },
+    {
+      "word": "California's",
+      "key": "californias",
+      "sentence": "s12",
+      "start": 76.04,
+      "end": 76.9,
+      "heard": "California's"
+    },
+    {
+      "word": "gold",
+      "key": "gold",
+      "sentence": "s12",
+      "start": 76.9,
+      "end": 77.1,
+      "heard": "gold"
+    },
+    {
+      "word": "rush.",
+      "key": "rush",
+      "sentence": "s12",
+      "start": 77.1,
+      "end": 77.48,
+      "heard": "rush."
+    },
+    {
+      "word": "Michigan",
+      "key": "michigan",
+      "sentence": "s13",
+      "start": 78.02,
+      "end": 78.38,
+      "heard": "Michigan"
+    },
+    {
+      "word": "lost",
+      "key": "lost",
+      "sentence": "s13",
+      "start": 78.38,
+      "end": 78.66,
+      "heard": "lost"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s13",
+      "start": 78.66,
+      "end": 78.84,
+      "heard": "a"
+    },
+    {
+      "word": "war,",
+      "key": "war",
+      "sentence": "s13",
+      "start": 78.84,
+      "end": 79.06,
+      "heard": "war"
+    },
+    {
+      "word": "and",
+      "key": "and",
+      "sentence": "s13",
+      "start": 79.06,
+      "end": 79.48,
+      "heard": "and"
+    },
+    {
+      "word": "won",
+      "key": "won",
+      "sentence": "s13",
+      "start": 79.48,
+      "end": 79.62,
+      "heard": "won"
+    },
+    {
+      "word": "a",
+      "key": "a",
+      "sentence": "s13",
+      "start": 79.62,
+      "end": 80.16,
+      "heard": "a"
+    },
+    {
+      "word": "peninsula.",
+      "key": "peninsula",
+      "sentence": "s13",
+      "start": 80.16,
+      "end": 80.16,
+      "heard": "peninsula."
+    }
+  ]
+}

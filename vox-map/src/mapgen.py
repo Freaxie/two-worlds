@@ -324,6 +324,10 @@ def build(scene, out_dir):
     bord = (bord.astype(np.float32) * land_in).astype(np.uint8)
     np.maximum(strokes, bord, out=strokes)
     del bord, land_in
+    # extra political boundaries (4 px dashed, 22 on / 18 off), e.g. state lines
+    for ln in getattr(scene, "BORDER_LINES", []):
+        if len(ln) > 1:
+            dashed(strokes, geo.pts_px(ln), 4, value=210)
     # coastlines 6 px (lakes 5 px)
     for c in coasts:
         stroke(strokes, c, 6)
